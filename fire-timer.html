@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIRE Calculator 2026 | Financial Independence Retire Early | FinanceHub</title>
+  <meta name="description" content="Free FIRE Calculator 2026. Calculate when you can achieve Financial Independence and Retire Early. Plan your path to financial freedom with the 4% rule and compound growth projections.">
+  <meta name="keywords" content="FIRE calculator, financial independence calculator, retire early calculator, 4% rule calculator, FIRE movement, financial freedom calculator, early retirement planning, FIRE number calculator, safe withdrawal rate, compound interest retirement, coast fire, lean fire, fat fire, barista fire">
+  <meta name="author" content="FinanceHub 2026">
+  <meta name="robots" content="index, follow">
+  
+  <link rel="canonical" href="https://financehub2026.com/fire-timer.html">
+  <meta property="og:title" content="FIRE Calculator 2026 | Financial Independence Retire Early">
+  <meta property="og:description" content="Calculate your path to Financial Independence and Early Retirement.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://financehub2026.com/fire-timer.html">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FIRE Calculator 2026",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Calculate when you can achieve Financial Independence and Retire Early using the 4% rule and compound growth projections."
+  }
+  </script>
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2310b981' rx='15' width='100' height='100'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='%23fff'>FH</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+    <p class="loading-text">Calculating your path to financial freedom...</p>
+    <div class="ad-container" id="adContainer">
+      <p class="ad-label">Sponsored</p>
+      <div class="ad-placeholder">
+        <i>🔥</i>
+        <p>Advertisement Space</p>
+        <small>Contact us at sponsor.me.website@gmail.com</small>
+      </div>
+    </div>
+  </div>
+  
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo"><span class="logo-icon">FH</span>FinanceHub</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="tax-calc.html">Tax Calc</a>
+        <a href="mortgage.html">Mortgage</a>
+        <a href="crypto.html">Crypto</a>
+        <a href="inflation.html">Inflation</a>
+        <a href="invoice.html">Invoice</a>
+        <a href="student-loans.html">Student Loans</a>
+        <a href="credit-cards.html">Credit Cards</a>
+        <a href="emergency-fund.html">Emergency Fund</a>
+        <a href="fire-timer.html" class="text-accent">FIRE Timer</a>
+        <a href="startup-costs.html">Startup Costs</a>
+      </div>
+    </div>
+  </nav>
+  
+  <main class="main-content">
+    <div class="tool-container">
+      <header class="tool-header">
+        <h1>FIRE Timer: Financial Independence Calculator</h1>
+        <p>Calculate when you can achieve Financial Independence and Retire Early. Plan your path to freedom using the 4% rule and compound growth projections.</p>
+      </header>
+      
+      <div class="tool-grid">
+        <div class="glass-card">
+          <h2 class="card-title"><i>🔥</i> Your FIRE Profile</h2>
+          
+          <div class="form-group">
+            <label class="form-label">Current Age</label>
+            <input type="text" class="form-input" id="currentAge" placeholder="30" value="30">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Current Net Worth ($)</label>
+            <input type="text" class="form-input" id="currentNetWorth" placeholder="100000" value="100000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Annual Expenses ($)</label>
+            <input type="text" class="form-input" id="annualExpenses" placeholder="50000" value="50000">
+            <small class="text-muted mt-1" style="display: block; color: var(--text-muted); font-size: 0.8rem;">Your estimated annual spending in retirement</small>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Monthly Investment ($)</label>
+            <input type="text" class="form-input" id="monthlyInvestment" placeholder="2000" value="2000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Expected Annual Return (%)</label>
+            <input type="text" class="form-input" id="expectedReturn" placeholder="7" value="7">
+            <small class="text-muted mt-1" style="display: block; color: var(--text-muted); font-size: 0.8rem;">After inflation, historical stock market average is ~7%</small>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Safe Withdrawal Rate (%)</label>
+            <input type="text" class="form-input" id="withdrawalRate" placeholder="4" value="4">
+            <small class="text-muted mt-1" style="display: block; color: var(--text-muted); font-size: 0.8rem;">The 4% rule is the traditional standard</small>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">FIRE Type</label>
+            <select class="form-select" id="fireType">
+              <option value="lean">Lean FIRE (Minimal expenses)</option>
+              <option value="regular" selected>Regular FIRE (Current lifestyle)</option>
+              <option value="fat">Fat FIRE (Luxury lifestyle)</option>
+            </select>
+          </div>
+          
+          <button class="btn btn-primary btn-full" id="calculateBtn">
+            <i>🧮</i> Calculate My FIRE Date
+          </button>
+        </div>
+        
+        <div class="glass-card">
+          <h2 class="card-title"><i>📊</i> Your FIRE Analysis</h2>
+          
+          <div class="result-item" style="background: rgba(16, 185, 129, 0.1); border-color: var(--accent);">
+            <div class="result-label">Your FIRE Number</div>
+            <div class="result-value" id="fireNumber" style="font-size: 2rem;">$1,250,000</div>
+            <small style="color: var(--text-muted); display: block; margin-top: 0.5rem;">The amount you need to retire</small>
+          </div>
+          
+          <div class="result-grid mt-3">
+            <div class="result-item">
+              <div class="result-label">Years to FIRE</div>
+              <div class="result-value positive" id="yearsToFire">18.5 years</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">FIRE Age</div>
+              <div class="result-value positive" id="fireAge">48</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">FIRE Date</div>
+              <div class="result-value positive" id="fireDate">July 2044</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Total Invested</div>
+              <div class="result-value" id="totalInvested">$544,000</div>
+            </div>
+          </div>
+          
+          <div class="result-grid mt-3">
+            <div class="result-item">
+              <div class="result-label">Investment Growth</div>
+              <div class="result-value positive" id="investmentGrowth">$706,000</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Annual Safe Withdrawal</div>
+              <div class="result-value" id="annualWithdrawal">$50,000</div>
+            </div>
+          </div>
+          
+          <div class="result-item mt-3" id="fireStatus" style="background: rgba(34, 197, 94, 0.1); border-color: var(--success);">
+            <div class="result-label">FIRE Status</div>
+            <div style="color: var(--success); margin-top: 0.5rem; font-weight: 600;">🔥 On track for financial independence!</div>
+          </div>
+          
+          <div class="chart-container">
+            <canvas id="fireChart"></canvas>
+          </div>
+        </div>
+      </div>
+      
+      <section class="educational-section">
+        <h2>The Complete Guide to Financial Independence and Early Retirement (FIRE)</h2>
+        
+        <p>The FIRE movement—Financial Independence, Retire Early—has gained tremendous popularity as people seek alternatives to traditional retirement timelines. By aggressively saving and investing, FIRE adherents aim to build enough wealth to support themselves without traditional employment, often decades earlier than conventional retirement age. This guide covers everything you need to know about pursuing financial independence.</p>
+        
+        <h3>Understanding the FIRE Movement</h3>
+        
+        <p>FIRE is built on two fundamental principles: dramatically increasing your savings rate and investing wisely to build passive income. While traditional advice suggests saving 10-15% of income for retirement, FIRE proponents often save 50% or more. This accelerated savings, combined with compound growth, can build substantial nest eggs in 10-20 years rather than 40.</p>
+        
+        <p>The movement isn't necessarily about never working again—it's about having the freedom to choose how you spend your time. Many FIRE achievers continue working on passion projects, start businesses, or engage in volunteer work. The goal is financial independence: having enough wealth that work becomes optional rather than mandatory.</p>
+        
+        <h3>Calculating Your FIRE Number</h3>
+        
+        <p>Your FIRE number is the amount of invested assets needed to support your desired lifestyle indefinitely. The most common method uses the 4% rule: multiply your annual expenses by 25. If you need $50,000 per year, your FIRE number is $1,250,000. This rule suggests you can safely withdraw 4% annually without depleting your portfolio over a 30-year retirement.</p>
+        
+        <p>The 4% rule comes from historical market research showing that a 60/40 stock/bond portfolio survived even the worst 30-year periods when withdrawing 4% annually. However, some experts recommend more conservative rates (3-3.5%) for longer retirements or early retirees who need their money to last 40-50 years. Our calculator lets you adjust the withdrawal rate based on your risk tolerance.</p>
+        
+        <h3>Types of FIRE: Finding Your Path</h3>
+        
+        <p>Lean FIRE involves achieving financial independence with minimal expenses, often $30,000-40,000 annually. This requires a smaller portfolio but means maintaining a frugal lifestyle indefinitely. It's ideal for those who find happiness in simplicity and don't require material comforts.</p>
+        
+        <p>Regular FIRE maintains your current lifestyle in retirement, requiring a portfolio that supports your existing expenses. Fat FIRE targets luxury retirement with $100,000+ annual spending, requiring significantly larger portfolios but providing maximum lifestyle flexibility. Coast FIRE means saving enough early that you can stop contributing and let compound growth carry you to your goal.</p>
+        
+        <h3>The Mathematics of Early Retirement</h3>
+        
+        <p>Two factors primarily determine how quickly you reach FIRE: your savings rate and your investment returns. A 50% savings rate means you're saving one year of expenses every year. Combined with 7% average returns, this can achieve FIRE in approximately 15 years. Higher savings rates accelerate this timeline dramatically.</p>
+        
+        <p>Compound interest is your most powerful ally. In the early years, contributions dominate portfolio growth. But after 10-15 years, investment returns typically exceed new contributions. This snowball effect is why starting early and staying consistent is so powerful. Our calculator shows how your portfolio grows over time, illustrating the power of compounding.</p>
+        
+        <h3>Building Your FIRE Portfolio</h3>
+        
+        <p>Most FIRE portfolios emphasize low-cost index funds, particularly total stock market and total bond market funds. These provide broad diversification with minimal fees. A common allocation is 80-100% stocks while accumulating, shifting to 60/40 or 50/50 stock/bond as you approach FIRE for stability.</p>
+        
+        <p>Tax optimization is crucial. Maximize tax-advantaged accounts like 401(k)s and IRAs. Consider Roth conversions during low-income years. Taxable brokerage accounts provide flexibility for early withdrawals. Health Savings Accounts (HSAs) offer triple tax advantages for healthcare expenses in retirement.</p>
+        
+        <h3>Strategies for Accelerating FIRE</h3>
+        
+        <p>Increasing income is often more effective than cutting expenses alone. Negotiate raises, develop side hustles, or pursue higher-paying career paths. Every extra dollar earned can be invested, accelerating your timeline. Simultaneously, optimize your spending by eliminating waste while maintaining quality of life.</p>
+        
+        <p>Geographic arbitrage—earning in high-cost areas while planning to retire in lower-cost locations—can dramatically reduce your FIRE number. Some achieve FIRE faster by moving to lower-cost countries where their dollars stretch further. House hacking, where you generate rental income from your primary residence, can eliminate housing costs.</p>
+        
+        <h3>Challenges and Considerations</h3>
+        
+        <p>Healthcare is a major concern for early retirees. Without employer-sponsored insurance, you'll need to budget for marketplace plans or health sharing ministries. Long-term care insurance may be worth considering. Plan for healthcare costs to increase faster than general inflation.</p>
+        
+        <p>Sequence of returns risk—the danger of poor market performance in early retirement—can devastate portfolios. Consider having 2-3 years of expenses in cash or bonds when you first retire to avoid selling investments during market downturns. Flexible withdrawal strategies that adjust spending based on market performance can also help.</p>
+        
+        <h3>Life After FIRE</h3>
+        
+        <p>Many FIRE achievers find that complete retirement isn't fulfilling. They pursue passion projects, start businesses, consult part-time, or volunteer extensively. The freedom to choose meaningful work without financial pressure often leads to more satisfying lives than traditional retirement.</p>
+        
+        <p>Social connections and purpose are crucial. Plan how you'll maintain relationships and find meaning outside traditional work. Many FIRE communities exist both online and locally, providing support and social connections with like-minded individuals.</p>
+        
+        <h3>Is FIRE Right for You?</h3>
+        
+        <p>FIRE requires significant sacrifices during your working years. Consider whether the trade-offs align with your values and life goals. Some prefer enjoying life gradually rather than deferring all enjoyment until retirement. Others find that pursuing FIRE actually improves their quality of life by reducing stress and increasing intentionality.</p>
+        
+        <p>Even if full FIRE isn't your goal, applying FIRE principles—higher savings rates, mindful spending, and smart investing—can improve any financial situation. You might pursue "FI" without the "RE," achieving financial independence while continuing meaningful work on your own terms.</p>
+        
+        <h3>Using Our FIRE Calculator</h3>
+        
+        <p>Input your current age, net worth, annual expenses, monthly investment amount, and expected returns. The calculator shows your FIRE number, years to FIRE, and projected FIRE age. Experiment with different savings rates and expense levels to see how they affect your timeline. Use this information to set realistic goals and track your progress toward financial independence.</p>
+      </section>
+      
+      <section class="keywords-section">
+        <h4>Related FIRE Topics</h4>
+        <div class="keywords-list">
+          <span class="keyword-tag">FIRE calculator</span>
+          <span class="keyword-tag">financial independence</span>
+          <span class="keyword-tag">retire early</span>
+          <span class="keyword-tag">4% rule</span>
+          <span class="keyword-tag">FIRE movement</span>
+          <span class="keyword-tag">lean fire</span>
+          <span class="keyword-tag">fat fire</span>
+          <span class="keyword-tag">coast fire</span>
+          <span class="keyword-tag">barista fire</span>
+          <span class="keyword-tag">safe withdrawal rate</span>
+          <span class="keyword-tag">FIRE number</span>
+          <span class="keyword-tag">early retirement planning</span>
+          <span class="keyword-tag">financial freedom</span>
+          <span class="keyword-tag">compound growth</span>
+          <span class="keyword-tag">passive income</span>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <section class="sponsorship-section">
+    <h3>🤝 Become a Sponsor</h3>
+    <p>Reach millions of financially-savvy users. Partner with FinanceHub 2026.</p>
+    <a href="mailto:sponsor.me.website@gmail.com" class="sponsorship-email">
+      <i>📧</i> sponsor.me.website@gmail.com
+    </a>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>FinanceHub 2026</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tax-calc.html">Tax Calculator</a></li>
+          <li><a href="mortgage.html">Mortgage Calculator</a></li>
+          <li><a href="crypto.html">Crypto Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>All Tools</h4>
+        <ul>
+          <li><a href="inflation.html">Inflation Calculator</a></li>
+          <li><a href="invoice.html">Invoice Generator</a></li>
+          <li><a href="student-loans.html">Student Loan Calculator</a></li>
+          <li><a href="credit-cards.html">Credit Card Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>More Tools</h4>
+        <ul>
+          <li><a href="emergency-fund.html">Emergency Fund</a></li>
+          <li><a href="fire-timer.html">FIRE Calculator</a></li>
+          <li><a href="startup-costs.html">Startup Costs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="mailto:sponsor.me.website@gmail.com">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceHub. All rights reserved. 100% Privacy-First. No data stored.</p>
+    </div>
+  </footer>
+  
+  <script src="js/main.js"></script>
+  <script>
+    (function() {
+      let fireChart = null;
+      
+      function calculateFire() {
+        const currentAge = parseInt(document.getElementById('currentAge').value) || 30;
+        const currentNetWorth = parseInput(document.getElementById('currentNetWorth').value) || 0;
+        const annualExpenses = parseInput(document.getElementById('annualExpenses').value) || 0;
+        const monthlyInvestment = parseInput(document.getElementById('monthlyInvestment').value) || 0;
+        const expectedReturn = parseFloat(document.getElementById('expectedReturn').value) || 7;
+        const withdrawalRate = parseFloat(document.getElementById('withdrawalRate').value) || 4;
+        const fireType = document.getElementById('fireType').value;
+        
+        // Adjust expenses based on FIRE type
+        let adjustedExpenses = annualExpenses;
+        if (fireType === 'lean') adjustedExpenses = annualExpenses * 0.7;
+        if (fireType === 'fat') adjustedExpenses = annualExpenses * 1.5;
+        
+        // Calculate FIRE number
+        const fireNumber = adjustedExpenses / (withdrawalRate / 100);
+        
+        // Calculate years to FIRE
+        const monthlyRate = expectedReturn / 100 / 12;
+        let yearsToFire = 0;
+        let projectedNetWorth = currentNetWorth;
+        const data = [currentNetWorth];
+        
+        while (projectedNetWorth < fireNumber && yearsToFire < 60) {
+          for (let m = 0; m < 12; m++) {
+            projectedNetWorth = projectedNetWorth * (1 + monthlyRate) + monthlyInvestment;
+          }
+          yearsToFire++;
+          data.push(projectedNetWorth);
+        }
+        
+        const fireAge = currentAge + yearsToFire;
+        const fireDate = new Date();
+        fireDate.setFullYear(fireDate.getFullYear() + yearsToFire);
+        
+        const totalInvested = currentNetWorth + (monthlyInvestment * 12 * yearsToFire);
+        const investmentGrowth = projectedNetWorth - totalInvested;
+        const annualWithdrawal = projectedNetWorth * (withdrawalRate / 100);
+        
+        // Update display
+        document.getElementById('fireNumber').textContent = formatCurrency(fireNumber);
+        document.getElementById('yearsToFire').textContent = yearsToFire + ' years';
+        document.getElementById('fireAge').textContent = fireAge;
+        document.getElementById('fireDate').textContent = fireDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+        document.getElementById('totalInvested').textContent = formatCurrency(totalInvested);
+        document.getElementById('investmentGrowth').textContent = formatCurrency(investmentGrowth);
+        document.getElementById('annualWithdrawal').textContent = formatCurrency(annualWithdrawal);
+        
+        // Status
+        const statusEl = document.getElementById('fireStatus');
+        if (yearsToFire <= 10) {
+          statusEl.style.cssText = 'background: rgba(34, 197, 94, 0.1); border-color: var(--success);';
+          statusEl.querySelector('div:last-child').textContent = '🔥 Fast track to FIRE! Excellent progress!';
+          statusEl.querySelector('div:last-child').style.color = 'var(--success)';
+        } else if (yearsToFire <= 20) {
+          statusEl.style.cssText = 'background: rgba(16, 185, 129, 0.1); border-color: var(--accent);';
+          statusEl.querySelector('div:last-child').textContent = '🔥 On track for financial independence!';
+          statusEl.querySelector('div:last-child').style.color = 'var(--accent)';
+        } else if (yearsToFire <= 30) {
+          statusEl.style.cssText = 'background: rgba(245, 158, 11, 0.1); border-color: var(--warning);';
+          statusEl.querySelector('div:last-child').textContent = '💪 Making progress! Consider increasing savings.';
+          statusEl.querySelector('div:last-child').style.color = 'var(--warning)';
+        } else {
+          statusEl.style.cssText = 'background: rgba(239, 68, 68, 0.1); border-color: var(--danger);';
+          statusEl.querySelector('div:last-child').textContent = '⚠️ Consider increasing income or reducing expenses.';
+          statusEl.querySelector('div:last-child').style.color = 'var(--danger)';
+        }
+        
+        updateChart(data, fireNumber, yearsToFire);
+      }
+      
+      function updateChart(data, fireNumber, years) {
+        const ctx = document.getElementById('fireChart').getContext('2d');
+        
+        if (fireChart) {
+          fireChart.destroy();
+        }
+        
+        const labels = [];
+        for (let i = 0; i < data.length; i++) {
+          labels.push('Year ' + i);
+        }
+        
+        fireChart = new Chart(ctx, {
+          type: 'line',
+          data: {
+            labels: labels,
+            datasets: [{
+              label: 'Net Worth',
+              data: data,
+              borderColor: '#10b981',
+              backgroundColor: 'rgba(16, 185, 129, 0.1)',
+              fill: true,
+              tension: 0.4
+            }, {
+              label: 'FIRE Number',
+              data: labels.map(() => fireNumber),
+              borderColor: '#3b82f6',
+              borderDash: [5, 5],
+              fill: false,
+              pointRadius: 0
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: {
+              intersect: false,
+              mode: 'index'
+            },
+            plugins: {
+              legend: {
+                position: 'bottom'
+              }
+            },
+            scales: {
+              y: {
+                ticks: {
+                  callback: function(value) {
+                    return '$' + (value / 1000) + 'k';
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      document.getElementById('calculateBtn').addEventListener('click', function() {
+        if (window.adSystem) {
+          window.adSystem.show(() => {
+            calculateFire();
+          });
+        } else {
+          calculateFire();
+        }
+      });
+      
+      const inputs = document.querySelectorAll('.form-input, .form-select');
+      inputs.forEach(input => {
+        input.addEventListener('change', calculateFire);
+      });
+      
+      calculateFire();
+    })();
+  </script>
+</body>
+</html>

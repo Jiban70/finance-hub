@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinanceHub 2026 | Free Financial Calculators & Tools</title>
+  <meta name="description" content="FinanceHub 2026 offers 10+ free financial calculators: Tax, Mortgage, Crypto, Inflation, Invoice Generator, Student Loans, Credit Cards, Emergency Fund, FIRE, and Startup Costs. 100% private, no data stored.">
+  <meta name="keywords" content="financial calculators, free finance tools, tax calculator, mortgage calculator, crypto tax calculator, inflation calculator, invoice generator, student loan calculator, credit card rewards calculator, emergency fund calculator, FIRE calculator, startup cost calculator, personal finance tools, money calculator">
+  <meta name="author" content="FinanceHub 2026">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  
+  <link rel="canonical" href="https://financehub2026.com/">
+  
+  <meta property="og:title" content="FinanceHub 2026 | Free Financial Calculators & Tools">
+  <meta property="og:description" content="10+ free financial calculators. Tax, Mortgage, Crypto, Inflation, Invoice Generator, and more. 100% private.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://financehub2026.com/">
+  <meta property="og:image" content="https://financehub2026.com/images/og-image.jpg">
+  <meta property="og:site_name" content="FinanceHub 2026">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FinanceHub 2026 | Free Financial Calculators">
+  <meta name="twitter:description" content="10+ free financial calculators. 100% private, no data stored.">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "FinanceHub 2026",
+    "url": "https://financehub2026.com/",
+    "description": "Free financial calculators and tools for personal finance, taxes, mortgages, crypto, and business planning.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://financehub2026.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "FinanceHub 2026",
+    "url": "https://financehub2026.com/",
+    "logo": "https://financehub2026.com/logo.png",
+    "sameAs": [
+      "https://twitter.com/financehub2026",
+      "https://facebook.com/financehub2026"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "sponsor.me.website@gmail.com",
+      "contactType": "Sponsorship"
+    }
+  }
+  </script>
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2310b981' rx='15' width='100' height='100'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='%23fff'>FH</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(59, 130, 246, 0.05));
+      border-radius: 24px;
+      margin-bottom: 3rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--text-primary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+    .hero-badges {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .hero-badge {
+      background: rgba(16, 185, 129, 0.1);
+      color: var(--accent);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+    .tool-card {
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+    .tool-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 8px 32px rgba(16, 185, 129, 0.15);
+    }
+    .tool-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .tool-card h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: var(--text-primary);
+    }
+    .tool-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+    }
+    .tool-link {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .features-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin: 4rem 0;
+    }
+    .feature-item {
+      text-align: center;
+      padding: 2rem;
+    }
+    .feature-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .feature-item h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    .feature-item p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo"><span class="logo-icon">FH</span>FinanceHub</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="text-accent">Home</a>
+        <a href="tax-calc.html">Tax Calc</a>
+        <a href="mortgage.html">Mortgage</a>
+        <a href="crypto.html">Crypto</a>
+        <a href="inflation.html">Inflation</a>
+        <a href="invoice.html">Invoice</a>
+        <a href="student-loans.html">Student Loans</a>
+        <a href="credit-cards.html">Credit Cards</a>
+        <a href="emergency-fund.html">Emergency Fund</a>
+        <a href="fire-timer.html">FIRE Timer</a>
+        <a href="startup-costs.html">Startup Costs</a>
+      </div>
+    </div>
+  </nav>
+  
+  <main class="main-content">
+    <div class="tool-container">
+      <!-- Hero Section -->
+      <section class="hero">
+        <h1>Your Complete Financial Toolkit</h1>
+        <p>10+ free, powerful calculators to help you make smarter financial decisions. From taxes to retirement, we've got you covered. 100% private — no data stored, ever.</p>
+        <div class="hero-badges">
+          <span class="hero-badge">✓ 100% Free</span>
+          <span class="hero-badge">✓ No Signup Required</span>
+          <span class="hero-badge">✓ Privacy First</span>
+          <span class="hero-badge">✓ Real-Time Results</span>
+        </div>
+      </section>
+      
+      <!-- Tools Grid -->
+      <h2 style="text-align: center; margin-bottom: 2rem; font-size: 1.75rem;">All Financial Tools</h2>
+      
+      <div class="tools-grid">
+        <a href="tax-calc.html" class="tool-card">
+          <div class="tool-icon">💰</div>
+          <h3>Tax Optimizer</h3>
+          <p>Calculate your 2026 tax liability, find deductions, and optimize withholdings. Federal, state, and FICA taxes.</p>
+          <span class="tool-link">Calculate Taxes →</span>
+        </a>
+        
+        <a href="mortgage.html" class="tool-card">
+          <div class="tool-icon">🏠</div>
+          <h3>Mortgage vs Rent</h3>
+          <p>Compare the true cost of buying vs renting. Calculate payments, PMI, taxes, and find your break-even point.</p>
+          <span class="tool-link">Compare Now →</span>
+        </a>
+        
+        <a href="crypto.html" class="tool-card">
+          <div class="tool-icon">₿</div>
+          <h3>Crypto Tax Calculator</h3>
+          <p>Calculate capital gains on Bitcoin, Ethereum, and altcoins. Short-term vs long-term tax rates.</p>
+          <span class="tool-link">Calculate Crypto Tax →</span>
+        </a>
+        
+        <a href="inflation.html" class="tool-card">
+          <div class="tool-icon">📈</div>
+          <h3>Inflation Calculator</h3>
+          <p>See how inflation erodes purchasing power and how compound interest helps you stay ahead.</p>
+          <span class="tool-link">Project Savings →</span>
+        </a>
+        
+        <a href="invoice.html" class="tool-card">
+          <div class="tool-icon">📄</div>
+          <h3>Invoice Generator</h3>
+          <p>Create professional invoices in seconds. Add line items, taxes, and download as PDF.</p>
+          <span class="tool-link">Create Invoice →</span>
+        </a>
+        
+        <a href="student-loans.html" class="tool-card">
+          <div class="tool-icon">🎓</div>
+          <h3>Student Loan Payoff</h3>
+          <p>Calculate payoff dates, see how extra payments save interest, and create your debt-free plan.</p>
+          <span class="tool-link">Plan Payoff →</span>
+        </a>
+        
+        <a href="credit-cards.html" class="tool-card">
+          <div class="tool-icon">💳</div>
+          <h3>Credit Card Rewards</h3>
+          <p>Compare cards side-by-side and maximize your cashback and points value.</p>
+          <span class="tool-link">Compare Cards →</span>
+        </a>
+        
+        <a href="emergency-fund.html" class="tool-card">
+          <div class="tool-icon">🛡️</div>
+          <h3>Emergency Fund</h3>
+          <p>Calculate how much you need to save and track your progress to financial security.</p>
+          <span class="tool-link">Build Safety Net →</span>
+        </a>
+        
+        <a href="fire-timer.html" class="tool-card">
+          <div class="tool-icon">🔥</div>
+          <h3>FIRE Timer</h3>
+          <p>Calculate when you can achieve Financial Independence and Retire Early.</p>
+          <span class="tool-link">Find Your FIRE Date →</span>
+        </a>
+        
+        <a href="startup-costs.html" class="tool-card">
+          <div class="tool-icon">🚀</div>
+          <h3>Startup Costs</h3>
+          <p>Estimate all expenses to launch your business. Plan your budget with confidence.</p>
+          <span class="tool-link">Plan Launch →</span>
+        </a>
+      </div>
+      
+      <!-- Features Section -->
+      <section class="features-section">
+        <div class="feature-item">
+          <div class="feature-icon">🔒</div>
+          <h3>100% Private</h3>
+          <p>All calculations happen in your browser. We never store or see your financial data.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">⚡</div>
+          <h3>Instant Results</h3>
+          <p>Get real-time calculations and visualizations as you adjust your inputs.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">📱</div>
+          <h3>Mobile Friendly</h3>
+          <p>Access all tools on any device. Calculate on the go, wherever you are.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🎯</div>
+          <h3>Accurate & Updated</h3>
+          <p>All calculators use current tax brackets, rates, and financial formulas for 2026.</p>
+        </div>
+      </section>
+      
+      <!-- About Section -->
+      <section class="educational-section">
+        <h2>Why FinanceHub 2026?</h2>
+        
+        <p>FinanceHub 2026 was created with a simple mission: to provide free, accurate, and private financial tools that help people make better money decisions. In a world where financial apps increasingly demand personal information, subscriptions, and data sharing, we believe everyone deserves access to quality financial calculators without sacrificing privacy.</p>
+        
+        <h3>Our Commitment to Privacy</h3>
+        
+        <p>Unlike most financial websites, we don't require you to create an account, provide your email, or share any personal information. All calculations happen directly in your browser using JavaScript. When you close the page, your data disappears with it. We don't use cookies to track you, and we don't sell or share any information with third parties.</p>
+        
+        <p>This privacy-first approach means you can explore sensitive financial scenarios—tax situations, debt payoff strategies, retirement planning—without worrying about your data being stored, analyzed, or monetized. Your financial life is yours alone.</p>
+        
+        <h3>Comprehensive Financial Tools</h3>
+        
+        <p>Our suite of calculators covers the full spectrum of personal finance. From everyday decisions like comparing credit card rewards to major life events like buying a home or starting a business, we provide the tools you need to analyze your options and make informed choices.</p>
+        
+        <p>Each calculator is designed with accuracy and usability in mind. We use current tax brackets, standard deductions, and financial formulas to ensure our results reflect real-world scenarios. Visual charts and clear explanations help you understand not just the numbers, but what they mean for your financial future.</p>
+        
+        <h3>Always Free, Always Improving</h3>
+        
+        <p>FinanceHub 2026 is and always will be free to use. We're committed to keeping our tools accessible to everyone, regardless of financial situation. As tax laws change and new financial strategies emerge, we update our calculators to ensure they remain relevant and accurate.</p>
+        
+        <p>Bookmark this page and return whenever you face a financial decision. Whether you're calculating your tax refund, planning your emergency fund, or dreaming of early retirement, FinanceHub 2026 is here to help you navigate your financial journey with confidence.</p>
+      </section>
+      
+      <!-- Keywords Section -->
+      <section class="keywords-section">
+        <h4>Popular Searches</h4>
+        <div class="keywords-list">
+          <span class="keyword-tag">tax calculator 2026</span>
+          <span class="keyword-tag">mortgage calculator</span>
+          <span class="keyword-tag">crypto tax calculator</span>
+          <span class="keyword-tag">inflation calculator</span>
+          <span class="keyword-tag">invoice generator</span>
+          <span class="keyword-tag">student loan payoff</span>
+          <span class="keyword-tag">credit card rewards</span>
+          <span class="keyword-tag">emergency fund calculator</span>
+          <span class="keyword-tag">FIRE calculator</span>
+          <span class="keyword-tag">startup costs</span>
+          <span class="keyword-tag">free financial tools</span>
+          <span class="keyword-tag">personal finance calculator</span>
+          <span class="keyword-tag">budget calculator</span>
+          <span class="keyword-tag">retirement calculator</span>
+          <span class="keyword-tag">debt payoff calculator</span>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <section class="sponsorship-section">
+    <h3>🤝 Become a Sponsor</h3>
+    <p>Reach millions of financially-savvy users. Partner with FinanceHub 2026.</p>
+    <a href="mailto:sponsor.me.website@gmail.com" class="sponsorship-email">
+      <i>📧</i> sponsor.me.website@gmail.com
+    </a>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>FinanceHub 2026</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tax-calc.html">Tax Calculator</a></li>
+          <li><a href="mortgage.html">Mortgage Calculator</a></li>
+          <li><a href="crypto.html">Crypto Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>All Tools</h4>
+        <ul>
+          <li><a href="inflation.html">Inflation Calculator</a></li>
+          <li><a href="invoice.html">Invoice Generator</a></li>
+          <li><a href="student-loans.html">Student Loan Calculator</a></li>
+          <li><a href="credit-cards.html">Credit Card Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>More Tools</h4>
+        <ul>
+          <li><a href="emergency-fund.html">Emergency Fund</a></li>
+          <li><a href="fire-timer.html">FIRE Calculator</a></li>
+          <li><a href="startup-costs.html">Startup Costs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="mailto:sponsor.me.website@gmail.com">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceHub. All rights reserved. 100% Privacy-First. No data stored.</p>
+    </div>
+  </footer>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

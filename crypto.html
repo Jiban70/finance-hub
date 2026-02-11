@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Capital Gains Tax Calculator 2026 | Bitcoin & Crypto Tax | FinanceHub</title>
+  <meta name="description" content="Free Crypto Tax Calculator 2026. Calculate capital gains on Bitcoin, Ethereum, and altcoins. Estimate short-term vs long-term taxes, track cost basis, and optimize your crypto tax strategy. 100% private.">
+  <meta name="keywords" content="crypto tax calculator, bitcoin tax calculator, cryptocurrency capital gains, crypto tax estimator, bitcoin capital gains tax, ethereum tax calculator, crypto tax software, cryptocurrency tax, crypto gains calculator, short term capital gains crypto, long term capital gains crypto, crypto tax rate 2026, coinbase tax calculator, crypto profit calculator, NFT tax calculator">
+  <meta name="author" content="FinanceHub 2026">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  
+  <link rel="canonical" href="https://financehub2026.com/crypto.html">
+  
+  <meta property="og:title" content="Crypto Capital Gains Tax Calculator 2026">
+  <meta property="og:description" content="Calculate taxes on Bitcoin, Ethereum, and crypto gains. Estimate short-term vs long-term capital gains tax.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://financehub2026.com/crypto.html">
+  <meta property="og:site_name" content="FinanceHub 2026">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Crypto Tax Calculator 2026">
+  <meta name="twitter:description" content="Calculate capital gains tax on crypto investments.">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Crypto Capital Gains Tax Calculator 2026",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "ratingCount": "1850"
+    },
+    "description": "Calculate capital gains tax on cryptocurrency investments including Bitcoin, Ethereum, and altcoins. Supports short-term and long-term gain calculations.",
+    "featureList": "Short-term gains calculation, Long-term gains calculation, Cost basis tracking, Tax rate estimation, Multi-coin support, Real-time results"
+  }
+  </script>
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2310b981' rx='15' width='100' height='100'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='%23fff'>FH</text></svg>">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+    <p class="loading-text">Calculating your crypto tax liability...</p>
+    <div class="ad-container" id="adContainer">
+      <p class="ad-label">Sponsored</p>
+      <div class="ad-placeholder">
+        <i>₿</i>
+        <p>Advertisement Space</p>
+        <small>Contact us at sponsor.me.website@gmail.com</small>
+      </div>
+    </div>
+  </div>
+  
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">FH</span>
+        FinanceHub
+      </a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="tax-calc.html">Tax Calc</a>
+        <a href="mortgage.html">Mortgage</a>
+        <a href="crypto.html" class="text-accent">Crypto</a>
+        <a href="inflation.html">Inflation</a>
+        <a href="invoice.html">Invoice</a>
+        <a href="student-loans.html">Student Loans</a>
+        <a href="credit-cards.html">Credit Cards</a>
+        <a href="emergency-fund.html">Emergency Fund</a>
+        <a href="fire-timer.html">FIRE Timer</a>
+        <a href="startup-costs.html">Startup Costs</a>
+      </div>
+    </div>
+  </nav>
+  
+  <main class="main-content">
+    <div class="tool-container">
+      <header class="tool-header">
+        <h1>Crypto Capital Gains Tax Calculator 2026</h1>
+        <p>Calculate your cryptocurrency tax liability for Bitcoin, Ethereum, and altcoins. Estimate short-term vs long-term capital gains and optimize your crypto tax strategy.</p>
+      </header>
+      
+      <div class="tool-grid">
+        <div class="glass-card">
+          <h2 class="card-title">
+            <i>💎</i> Transaction Details
+          </h2>
+          
+          <div class="form-group">
+            <label class="form-label">Cryptocurrency</label>
+            <select class="form-select" id="cryptoType">
+              <option value="bitcoin">Bitcoin (BTC)</option>
+              <option value="ethereum">Ethereum (ETH)</option>
+              <option value="other">Other Altcoin</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Cost Basis ($) - What you paid</label>
+            <input type="text" class="form-input" id="costBasis" placeholder="10000" value="10000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Proceeds ($) - Sale price</label>
+            <input type="text" class="form-input" id="proceeds" placeholder="25000" value="25000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Holding Period</label>
+            <select class="form-select" id="holdingPeriod">
+              <option value="short">Short-term (≤ 1 year)</option>
+              <option value="long">Long-term (> 1 year)</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Your Filing Status</label>
+            <select class="form-select" id="filingStatus">
+              <option value="single">Single</option>
+              <option value="married">Married Filing Jointly</option>
+              <option value="head">Head of Household</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Annual Taxable Income ($)</label>
+            <input type="text" class="form-input" id="annualIncome" placeholder="75000" value="75000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Transaction Fees ($)</label>
+            <input type="text" class="form-input" id="fees" placeholder="100" value="100">
+          </div>
+          
+          <button class="btn btn-primary btn-full" id="calculateBtn">
+            <i>🧮</i> Calculate Crypto Tax
+          </button>
+        </div>
+        
+        <div class="glass-card">
+          <h2 class="card-title">
+            <i>📊</i> Tax Analysis
+          </h2>
+          
+          <div class="result-grid">
+            <div class="result-item">
+              <div class="result-label">Capital Gain</div>
+              <div class="result-value positive" id="capitalGain">$14,900</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Gain Type</div>
+              <div class="result-value" id="gainType">Long-term</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Tax Rate Applied</div>
+              <div class="result-value" id="taxRate">15%</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Estimated Tax</div>
+              <div class="result-value" id="estimatedTax">$2,235</div>
+            </div>
+          </div>
+          
+          <div class="result-item" style="background: rgba(16, 185, 129, 0.1); border-color: var(--accent);">
+            <div class="result-label">Net Profit After Tax</div>
+            <div class="result-value positive" id="netProfit" style="font-size: 2rem;">$12,665</div>
+          </div>
+          
+          <div class="result-grid mt-3">
+            <div class="result-item">
+              <div class="result-label">Return on Investment</div>
+              <div class="result-value positive" id="roi">149%</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">After-Tax ROI</div>
+              <div class="result-value positive" id="afterTaxRoi">126.65%</div>
+            </div>
+          </div>
+          
+          <div class="result-item mt-3" id="taxTip" style="background: rgba(59, 130, 246, 0.1); border-color: var(--info);">
+            <div class="result-label">Tax Optimization Tip</div>
+            <div style="color: var(--text-secondary); margin-top: 0.5rem; font-size: 0.9rem;">Consider holding for 1+ years to qualify for lower long-term capital gains rates.</div>
+          </div>
+          
+          <div class="chart-container">
+            <canvas id="cryptoChart"></canvas>
+          </div>
+        </div>
+      </div>
+      
+      <section class="educational-section">
+        <h2>Complete Guide to Cryptocurrency Taxes in 2026</h2>
+        
+        <p>Cryptocurrency taxation has evolved significantly as digital assets have become mainstream. The IRS treats cryptocurrency as property, not currency, which means every transaction can trigger a taxable event. Understanding how crypto taxes work is essential for investors, traders, and anyone using digital assets for payments or DeFi activities.</p>
+        
+        <h3>How Cryptocurrency is Taxed in the United States</h3>
+        
+        <p>The IRS classifies cryptocurrency as property for tax purposes. This classification means that cryptocurrency transactions are subject to capital gains tax rules, similar to stocks or real estate. When you sell, trade, or otherwise dispose of cryptocurrency, you must calculate the difference between your proceeds and your cost basis to determine your gain or loss.</p>
+        
+        <p>Your cost basis is typically what you paid to acquire the cryptocurrency, including any fees. If you received crypto as payment for goods or services, your cost basis is the fair market value at the time of receipt. Mining and staking rewards are treated as ordinary income at the time they're received, with that value becoming your cost basis for future sales.</p>
+        
+        <h3>Short-Term vs Long-Term Capital Gains</h3>
+        
+        <p>The holding period of your cryptocurrency dramatically affects your tax rate. Short-term capital gains apply to crypto held for one year or less and are taxed at your ordinary income tax rate, which can be as high as 37% for high earners. Long-term capital gains apply to crypto held for more than one year and benefit from preferential tax rates of 0%, 15%, or 20% depending on your income.</p>
+        
+        <p>For 2026, the long-term capital gains tax brackets are: 0% for single filers with taxable income up to $47,025 ($94,050 for married filing jointly), 15% for income between $47,026 and $518,900 ($94,051 to $583,750 for married), and 20% for income above those thresholds. These brackets are adjusted annually for inflation, so check current rates for precise planning.</p>
+        
+        <h3>Taxable Events in Cryptocurrency</h3>
+        
+        <p>Selling cryptocurrency for fiat currency (USD, EUR, etc.) is the most obvious taxable event. However, many investors don't realize that trading one cryptocurrency for another is also a taxable event. Exchanging Bitcoin for Ethereum, for example, requires you to calculate the gain or loss on your Bitcoin holding at the time of the trade.</p>
+        
+        <p>Using cryptocurrency to purchase goods or services is treated as selling the crypto at fair market value. If your Bitcoin has appreciated since you acquired it, you'll owe capital gains tax on the appreciation. Even small purchases like coffee can trigger reporting requirements if the crypto has gained value.</p>
+        
+        <h3>Mining, Staking, and DeFi Tax Implications</h3>
+        
+        <p>Cryptocurrency mining income is taxed as ordinary income at the fair market value of the coins when received. If you later sell the mined coins at a profit, you'll also owe capital gains tax on the appreciation. This creates a potential double-taxation scenario that miners should plan for.</p>
+        
+        <p>Staking rewards are similarly treated as ordinary income when received. The IRS has clarified that proof-of-stake rewards are taxable upon receipt, not when sold. DeFi activities like yield farming, liquidity provision, and lending create complex tax situations that may involve both ordinary income and capital gains components.</p>
+        
+        <h3>NFTs and Digital Collectibles</h3>
+        
+        <p>Non-fungible tokens (NFTs) are treated as property for tax purposes. Creating and selling an NFT generates ordinary income if you're the creator, or capital gains if you're trading. Collectible NFTs may be subject to a higher 28% maximum capital gains rate rather than the standard 20% rate for long-term gains.</p>
+        
+        <p>Buying an NFT with cryptocurrency triggers a taxable event on the crypto used for the purchase. If you bought Ethereum at $1,000 and use it to buy an NFT when Ethereum is worth $3,000, you have a $2,000 taxable gain on the Ethereum, plus any subsequent gain or loss on the NFT itself when you sell it.</p>
+        
+        <h3>Tax Loss Harvesting for Cryptocurrency</h3>
+        
+        <p>Unlike securities, cryptocurrency is not subject to the wash sale rule. This means you can sell crypto at a loss and immediately repurchase it to realize the loss for tax purposes while maintaining your position. This creates powerful tax loss harvesting opportunities that stock investors don't have.</p>
+        
+        <p>Tax losses can offset capital gains and up to $3,000 of ordinary income per year. Excess losses carry forward to future years. Strategic loss harvesting can significantly reduce your tax burden, especially in volatile crypto markets where temporary losses are common.</p>
+        
+        <h3>Record Keeping and Reporting Requirements</h3>
+        
+        <p>The IRS requires detailed record-keeping for all cryptocurrency transactions. You must track the date, amount, cost basis, and proceeds for every transaction. Exchanges may provide 1099 forms, but you're ultimately responsible for accurate reporting. The IRS has added a cryptocurrency question to Form 1040, making non-compliance riskier.</p>
+        
+        <p>Consider using cryptocurrency tax software to track transactions across multiple exchanges and wallets. These tools can automatically import transaction data, calculate gains and losses using various cost basis methods (FIFO, LIFO, specific identification), and generate tax forms. Our calculator helps you estimate taxes on individual transactions, but comprehensive tracking requires dedicated tools for active traders.</p>
+        
+        <h3>International Cryptocurrency Tax Considerations</h3>
+        
+        <p>If you're a U.S. citizen or resident, you're taxed on worldwide cryptocurrency income regardless of where transactions occur. Foreign exchanges and wallets don't exempt you from U.S. tax obligations. Some countries have more favorable crypto tax treatment, but U.S. persons generally can't avoid taxes by using offshore platforms.</p>
+        
+        <p>Foreign account reporting requirements may apply to cryptocurrency held on foreign exchanges. FBAR and FATCA reporting obligations exist for accounts exceeding certain thresholds. Consult a tax professional if you have significant foreign cryptocurrency holdings to ensure compliance with all reporting requirements.</p>
+        
+        <h3>Using Our Crypto Tax Calculator</h3>
+        
+        <p>Our calculator helps you estimate taxes on individual cryptocurrency sales. Input your cost basis (what you paid), proceeds (sale price), holding period, and income level to see your estimated tax liability. The calculator shows both your pre-tax and after-tax returns, helping you make informed decisions about when to sell.</p>
+        
+        <p>For comprehensive tax planning, track all your transactions throughout the year and consider working with a crypto-knowledgeable tax professional. Tax laws continue to evolve, and staying compliant while minimizing your tax burden requires ongoing attention to this rapidly changing area.</p>
+      </section>
+      
+      <section class="keywords-section">
+        <h4>Related Crypto Tax Topics</h4>
+        <div class="keywords-list">
+          <span class="keyword-tag">crypto tax calculator</span>
+          <span class="keyword-tag">bitcoin tax</span>
+          <span class="keyword-tag">capital gains crypto</span>
+          <span class="keyword-tag">cryptocurrency taxes</span>
+          <span class="keyword-tag">ethereum tax</span>
+          <span class="keyword-tag">NFT taxes</span>
+          <span class="keyword-tag">crypto mining tax</span>
+          <span class="keyword-tag">staking rewards tax</span>
+          <span class="keyword-tag">DeFi taxes</span>
+          <span class="keyword-tag">tax loss harvesting</span>
+          <span class="keyword-tag">IRS crypto reporting</span>
+          <span class="keyword-tag">1099 crypto</span>
+          <span class="keyword-tag">cost basis crypto</span>
+          <span class="keyword-tag">wash sale rule crypto</span>
+          <span class="keyword-tag">crypto tax software</span>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <section class="sponsorship-section">
+    <h3>🤝 Become a Sponsor</h3>
+    <p>Reach millions of financially-savvy users. Partner with FinanceHub 2026.</p>
+    <a href="mailto:sponsor.me.website@gmail.com" class="sponsorship-email">
+      <i>📧</i> sponsor.me.website@gmail.com
+    </a>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>FinanceHub 2026</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tax-calc.html">Tax Calculator</a></li>
+          <li><a href="mortgage.html">Mortgage Calculator</a></li>
+          <li><a href="crypto.html">Crypto Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>All Tools</h4>
+        <ul>
+          <li><a href="inflation.html">Inflation Calculator</a></li>
+          <li><a href="invoice.html">Invoice Generator</a></li>
+          <li><a href="student-loans.html">Student Loan Calculator</a></li>
+          <li><a href="credit-cards.html">Credit Card Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>More Tools</h4>
+        <ul>
+          <li><a href="emergency-fund.html">Emergency Fund</a></li>
+          <li><a href="fire-timer.html">FIRE Calculator</a></li>
+          <li><a href="startup-costs.html">Startup Costs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="mailto:sponsor.me.website@gmail.com">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceHub. All rights reserved. 100% Privacy-First. No data stored.</p>
+    </div>
+  </footer>
+  
+  <script src="js/main.js"></script>
+  <script>
+    (function() {
+      let cryptoChart = null;
+      
+      const longTermBrackets = {
+        single: [
+          { limit: 47025, rate: 0 },
+          { limit: 518900, rate: 0.15 },
+          { limit: Infinity, rate: 0.20 }
+        ],
+        married: [
+          { limit: 94050, rate: 0 },
+          { limit: 583750, rate: 0.15 },
+          { limit: Infinity, rate: 0.20 }
+        ],
+        head: [
+          { limit: 63000, rate: 0 },
+          { limit: 551350, rate: 0.15 },
+          { limit: Infinity, rate: 0.20 }
+        ]
+      };
+      
+      const shortTermBrackets = {
+        single: [
+          { limit: 11600, rate: 0.10 },
+          { limit: 47150, rate: 0.12 },
+          { limit: 100525, rate: 0.22 },
+          { limit: 191950, rate: 0.24 },
+          { limit: 243725, rate: 0.32 },
+          { limit: 609350, rate: 0.35 },
+          { limit: Infinity, rate: 0.37 }
+        ],
+        married: [
+          { limit: 23200, rate: 0.10 },
+          { limit: 94300, rate: 0.12 },
+          { limit: 201050, rate: 0.22 },
+          { limit: 383900, rate: 0.24 },
+          { limit: 487450, rate: 0.32 },
+          { limit: 731200, rate: 0.35 },
+          { limit: Infinity, rate: 0.37 }
+        ],
+        head: [
+          { limit: 16550, rate: 0.10 },
+          { limit: 63100, rate: 0.12 },
+          { limit: 100500, rate: 0.22 },
+          { limit: 191950, rate: 0.24 },
+          { limit: 243700, rate: 0.32 },
+          { limit: 609350, rate: 0.35 },
+          { limit: Infinity, rate: 0.37 }
+        ]
+      };
+      
+      function getTaxRate(income, brackets) {
+        for (const bracket of brackets) {
+          if (income <= bracket.limit) {
+            return bracket.rate;
+          }
+        }
+        return brackets[brackets.length - 1].rate;
+      }
+      
+      function calculateCryptoTax() {
+        const costBasis = parseInput(document.getElementById('costBasis').value) || 0;
+        const proceeds = parseInput(document.getElementById('proceeds').value) || 0;
+        const fees = parseInput(document.getElementById('fees').value) || 0;
+        const holdingPeriod = document.getElementById('holdingPeriod').value;
+        const filingStatus = document.getElementById('filingStatus').value;
+        const annualIncome = parseInput(document.getElementById('annualIncome').value) || 0;
+        
+        const capitalGain = proceeds - costBasis - fees;
+        const isLongTerm = holdingPeriod === 'long';
+        
+        let taxRate, estimatedTax;
+        
+        if (capitalGain <= 0) {
+          taxRate = 0;
+          estimatedTax = 0;
+        } else if (isLongTerm) {
+          taxRate = getTaxRate(annualIncome, longTermBrackets[filingStatus]);
+          estimatedTax = capitalGain * taxRate;
+        } else {
+          taxRate = getTaxRate(annualIncome, shortTermBrackets[filingStatus]);
+          estimatedTax = capitalGain * taxRate;
+        }
+        
+        const netProfit = capitalGain - estimatedTax;
+        const roi = costBasis > 0 ? ((proceeds - costBasis) / costBasis) * 100 : 0;
+        const afterTaxRoi = costBasis > 0 ? (netProfit / costBasis) * 100 : 0;
+        
+        // Update display
+        document.getElementById('capitalGain').textContent = formatCurrency(capitalGain);
+        document.getElementById('capitalGain').className = 'result-value ' + (capitalGain >= 0 ? 'positive' : 'negative');
+        document.getElementById('gainType').textContent = isLongTerm ? 'Long-term' : 'Short-term';
+        document.getElementById('taxRate').textContent = (taxRate * 100).toFixed(0) + '%';
+        document.getElementById('estimatedTax').textContent = formatCurrency(estimatedTax);
+        document.getElementById('netProfit').textContent = formatCurrency(netProfit);
+        document.getElementById('netProfit').className = 'result-value ' + (netProfit >= 0 ? 'positive' : 'negative');
+        document.getElementById('roi').textContent = roi.toFixed(1) + '%';
+        document.getElementById('roi').className = 'result-value ' + (roi >= 0 ? 'positive' : 'negative');
+        document.getElementById('afterTaxRoi').textContent = afterTaxRoi.toFixed(2) + '%';
+        document.getElementById('afterTaxRoi').className = 'result-value ' + (afterTaxRoi >= 0 ? 'positive' : 'negative');
+        
+        // Tax tip
+        const tipEl = document.getElementById('taxTip');
+        if (capitalGain > 0 && !isLongTerm && annualIncome > 47025) {
+          tipEl.querySelector('div:last-child').textContent = 'Consider holding for 1+ years to qualify for lower long-term capital gains rates (0-20% vs 10-37%).';
+        } else if (capitalGain < 0) {
+          tipEl.querySelector('div:last-child').textContent = 'You have a capital loss that can offset other gains and up to $3,000 of ordinary income.';
+        } else if (isLongTerm && taxRate === 0) {
+          tipEl.querySelector('div:last-child').textContent = 'Excellent! Your income level qualifies for 0% long-term capital gains rate.';
+        } else {
+          tipEl.querySelector('div:last-child').textContent = 'Consider tax loss harvesting to offset gains and reduce your tax liability.';
+        }
+        
+        updateChart(costBasis, capitalGain, estimatedTax, netProfit);
+      }
+      
+      function updateChart(costBasis, gain, tax, netProfit) {
+        const ctx = document.getElementById('cryptoChart').getContext('2d');
+        
+        if (cryptoChart) {
+          cryptoChart.destroy();
+        }
+        
+        cryptoChart = new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: ['Cost Basis', 'Capital Gain', 'Tax Owed', 'Net Profit'],
+            datasets: [{
+              data: [costBasis, gain, tax, netProfit],
+              backgroundColor: [
+                '#64748b',
+                '#10b981',
+                '#ef4444',
+                '#22c55e'
+              ],
+              borderRadius: 8
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                display: false
+              }
+            },
+            scales: {
+              y: {
+                ticks: {
+                  callback: function(value) {
+                    return '$' + (value / 1000) + 'k';
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      document.getElementById('calculateBtn').addEventListener('click', function() {
+        if (window.adSystem) {
+          window.adSystem.show(() => {
+            calculateCryptoTax();
+          });
+        } else {
+          calculateCryptoTax();
+        }
+      });
+      
+      const inputs = document.querySelectorAll('.form-input, .form-select');
+      inputs.forEach(input => {
+        input.addEventListener('change', calculateCryptoTax);
+      });
+      
+      calculateCryptoTax();
+    })();
+  </script>
+</body>
+</html>

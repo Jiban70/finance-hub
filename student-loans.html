@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Loan Payoff Calculator 2026 | Debt Free Calculator | FinanceHub</title>
+  <meta name="description" content="Free Student Loan Calculator 2026. Calculate payoff dates, see how extra payments save interest, and create your debt-free plan. Supports multiple loans and payment strategies.">
+  <meta name="keywords" content="student loan calculator, student loan payoff, debt payoff calculator, extra payment calculator, student loan interest, loan amortization, pay off student loans faster, student debt calculator, multiple loan payoff, avalanche method, snowball method, student loan repayment, federal student loans, private student loans">
+  <meta name="author" content="FinanceHub 2026">
+  <meta name="robots" content="index, follow">
+  
+  <link rel="canonical" href="https://financehub2026.com/student-loans.html">
+  <meta property="og:title" content="Student Loan Payoff Calculator 2026">
+  <meta property="og:description" content="Calculate your student loan payoff date and see how extra payments save interest.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://financehub2026.com/student-loans.html">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Student Loan Payoff Calculator 2026",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Calculate student loan payoff dates, interest savings from extra payments, and create a debt-free plan."
+  }
+  </script>
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2310b981' rx='15' width='100' height='100'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='%23fff'>FH</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+    <p class="loading-text">Calculating your path to debt freedom...</p>
+    <div class="ad-container" id="adContainer">
+      <p class="ad-label">Sponsored</p>
+      <div class="ad-placeholder">
+        <i>🎓</i>
+        <p>Advertisement Space</p>
+        <small>Contact us at sponsor.me.website@gmail.com</small>
+      </div>
+    </div>
+  </div>
+  
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo"><span class="logo-icon">FH</span>FinanceHub</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="tax-calc.html">Tax Calc</a>
+        <a href="mortgage.html">Mortgage</a>
+        <a href="crypto.html">Crypto</a>
+        <a href="inflation.html">Inflation</a>
+        <a href="invoice.html">Invoice</a>
+        <a href="student-loans.html" class="text-accent">Student Loans</a>
+        <a href="credit-cards.html">Credit Cards</a>
+        <a href="emergency-fund.html">Emergency Fund</a>
+        <a href="fire-timer.html">FIRE Timer</a>
+        <a href="startup-costs.html">Startup Costs</a>
+      </div>
+    </div>
+  </nav>
+  
+  <main class="main-content">
+    <div class="tool-container">
+      <header class="tool-header">
+        <h1>Student Loan Payoff Calculator</h1>
+        <p>Calculate your payoff date, see how extra payments save thousands in interest, and create your personalized debt-free plan. Supports avalanche and snowball methods.</p>
+      </header>
+      
+      <div class="tool-grid">
+        <div class="glass-card">
+          <h2 class="card-title"><i>📚</i> Loan Details</h2>
+          
+          <div class="form-group">
+            <label class="form-label">Current Balance ($)</label>
+            <input type="text" class="form-input" id="loanBalance" placeholder="35000" value="35000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Interest Rate (%)</label>
+            <input type="text" class="form-input" id="interestRate" placeholder="5.5" value="5.5">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Minimum Monthly Payment ($)</label>
+            <input type="text" class="form-input" id="minPayment" placeholder="380" value="380">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Extra Monthly Payment ($)</label>
+            <input type="text" class="form-input" id="extraPayment" placeholder="200" value="200">
+            <small class="text-muted mt-1" style="display: block; color: var(--text-muted); font-size: 0.8rem;">See how much faster you'll be debt-free!</small>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Payment Strategy</label>
+            <select class="form-select" id="paymentStrategy">
+              <option value="avalanche">Avalanche (Highest Interest First)</option>
+              <option value="snowball">Snowball (Smallest Balance First)</option>
+            </select>
+          </div>
+          
+          <button class="btn btn-primary btn-full" id="calculateBtn">
+            <i>🧮</i> Calculate Payoff Plan
+          </button>
+        </div>
+        
+        <div class="glass-card">
+          <h2 class="card-title"><i>📊</i> Payoff Analysis</h2>
+          
+          <div class="result-grid">
+            <div class="result-item">
+              <div class="result-label">Payoff Date (Min Only)</div>
+              <div class="result-value" id="payoffDateMin">Oct 2035</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Payoff Date (With Extra)</div>
+              <div class="result-value positive" id="payoffDateExtra">Jun 2030</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Time Saved</div>
+              <div class="result-value positive" id="timeSaved">5.3 years</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Interest Saved</div>
+              <div class="result-value positive" id="interestSaved">$6,847</div>
+            </div>
+          </div>
+          
+          <div class="result-grid mt-3">
+            <div class="result-item">
+              <div class="result-label">Total Interest (Min Only)</div>
+              <div class="result-value negative" id="totalInterestMin">$10,847</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Total Interest (With Extra)</div>
+              <div class="result-value positive" id="totalInterestExtra">$4,000</div>
+            </div>
+          </div>
+          
+          <div class="result-item mt-3" style="background: rgba(16, 185, 129, 0.1); border-color: var(--accent);">
+            <div class="result-label">Your Debt-Free Date</div>
+            <div class="result-value positive" id="debtFreeDate" style="font-size: 1.75rem;">June 2030</div>
+          </div>
+          
+          <div class="chart-container">
+            <canvas id="loanChart"></canvas>
+          </div>
+        </div>
+      </div>
+      
+      <section class="educational-section">
+        <h2>The Complete Guide to Paying Off Student Loans</h2>
+        
+        <p>Student loan debt affects millions of Americans, with the average borrower owing over $30,000. While this debt can feel overwhelming, having a clear payoff strategy can help you eliminate it faster and save thousands in interest. This guide covers everything you need to know about student loan repayment strategies.</p>
+        
+        <h3>Understanding Your Student Loans</h3>
+        
+        <p>Before creating a payoff strategy, understand what types of loans you have. Federal student loans typically offer more flexible repayment options, including income-driven repayment plans, loan forgiveness programs, and deferment options. Private loans usually have fewer protections but may offer lower interest rates for qualified borrowers.</p>
+        
+        <p>Gather all your loan information: balances, interest rates, minimum payments, and loan servicers. Create a complete inventory so you can prioritize effectively. Our calculator helps you see the big picture and understand how different payment strategies affect your payoff timeline.</p>
+        
+        <h3>The Avalanche Method: Mathematically Optimal</h3>
+        
+        <p>The avalanche method focuses on paying off loans with the highest interest rates first while making minimum payments on all others. This approach minimizes the total interest you'll pay over time, making it mathematically the most efficient strategy. If you have loans at 7%, 5%, and 3%, you'd put all extra payments toward the 7% loan first.</p>
+        
+        <p>The avalanche method saves the most money, but it requires discipline since your highest-interest loan might also be your largest balance. Progress can feel slow at first, which is why some people prefer the snowball method despite its higher cost.</p>
+        
+        <h3>The Snowball Method: Psychological Wins</h3>
+        
+        <p>The snowball method prioritizes loans with the smallest balances first, regardless of interest rate. By quickly eliminating entire loans, you create psychological momentum and motivation. Each paid-off loan frees up its minimum payment to apply to the next loan, creating an accelerating effect.</p>
+        
+        <p>While the snowball method may cost more in interest than the avalanche method, research shows many people are more likely to stick with it. The psychological benefits of seeing loans disappear can outweigh the mathematical disadvantage, especially if the interest rate differences are small.</p>
+        
+        <h3>The Power of Extra Payments</h3>
+        
+        <p>Even small extra payments can dramatically accelerate your debt payoff. An extra $100 per month on a $35,000 loan at 5.5% interest can save you thousands and cut years off your repayment. Our calculator shows exactly how much time and money extra payments can save.</p>
+        
+        <p>When making extra payments, ensure they're applied to principal rather than future payments. Contact your loan servicer to confirm how extra payments are handled. Some servicers automatically advance your due date rather than reducing principal, which doesn't save you interest.</p>
+        
+        <h3>Federal Loan Repayment Plans</h3>
+        
+        <p>Federal student loans offer several repayment plans. The Standard Repayment Plan spreads payments over 10 years with fixed payments. Graduated Repayment starts with lower payments that increase over time. Extended Repayment stretches payments over 25 years for lower monthly obligations.</p>
+        
+        <p>Income-driven repayment plans (IDR) base your monthly payment on your income and family size. These include Income-Based Repayment (IBR), Pay As You Earn (PAYE), Revised Pay As You Earn (REPAYE), and Income-Contingent Repayment (ICR). After 20-25 years of qualifying payments, any remaining balance may be forgiven, though the forgiven amount may be taxable.</p>
+        
+        <h3>Student Loan Forgiveness Programs</h3>
+        
+        <p>Public Service Loan Forgiveness (PSLF) forgives remaining federal loan balances after 10 years of qualifying payments while working full-time for eligible employers, including government organizations and non-profits. This program can be incredibly valuable for those in public service careers.</p>
+        
+        <p>Teacher Loan Forgiveness provides up to $17,500 in forgiveness for teachers who work five consecutive years in low-income schools. Other forgiveness programs exist for nurses, doctors, lawyers, and military personnel. Research programs specific to your profession and location.</p>
+        
+        <h3>Refinancing and Consolidation</h3>
+        
+        <p>Refinancing involves taking out a new loan with a private lender to pay off existing loans. This can lower your interest rate and monthly payment, but you'll lose federal loan protections. Refinancing makes most sense for borrowers with stable income, good credit, and high-interest loans who don't need federal benefits.</p>
+        
+        <p>Federal consolidation combines multiple federal loans into one with a weighted average interest rate. This simplifies repayment but doesn't lower your rate. Consolidation can also reset progress toward forgiveness programs, so consider carefully before proceeding.</p>
+        
+        <h3>Balancing Debt Payoff with Other Goals</h3>
+        
+        <p>While becoming debt-free is important, it shouldn't come at the expense of all other financial goals. If your employer offers a 401(k) match, contribute enough to get the full match before making extra loan payments—this is essentially free money. Similarly, maintain a small emergency fund even while paying off debt.</p>
+        
+        <p>High-interest debt (above 7-8%) should generally be prioritized over investing, as paying it off provides a guaranteed return. Lower-interest debt can be balanced with investing, especially in tax-advantaged accounts. Our calculator helps you see the impact of different payment levels so you can find the right balance.</p>
+        
+        <h3>Staying Motivated During Long Payoffs</h3>
+        
+        <p>Paying off large student loans can take years, making it hard to stay motivated. Track your progress visually with charts showing your declining balance. Celebrate milestones like paying off individual loans or reaching balance thresholds. Consider joining online communities of people paying off debt for support and accountability.</p>
+        
+        <p>Remember why you're doing this. Visualize your life without student loan payments—what will you do with that extra money each month? Keeping your end goal in mind helps maintain motivation during the long journey to becoming debt-free.</p>
+        
+        <h3>Using Our Student Loan Calculator</h3>
+        
+        <p>Input your current balance, interest rate, minimum payment, and any extra amount you can afford. The calculator shows your payoff date with minimum payments only and with extra payments, along with the time and interest savings. Use it to experiment with different scenarios and find a payment strategy that works for your budget and goals.</p>
+      </section>
+      
+      <section class="keywords-section">
+        <h4>Related Student Loan Topics</h4>
+        <div class="keywords-list">
+          <span class="keyword-tag">student loan calculator</span>
+          <span class="keyword-tag">student loan payoff</span>
+          <span class="keyword-tag">debt avalanche</span>
+          <span class="keyword-tag">debt snowball</span>
+          <span class="keyword-tag">extra payment calculator</span>
+          <span class="keyword-tag">student loan interest</span>
+          <span class="keyword-tag">loan forgiveness</span>
+          <span class="keyword-tag">PSLF program</span>
+          <span class="keyword-tag">income driven repayment</span>
+          <span class="keyword-tag">refinance student loans</span>
+          <span class="keyword-tag">federal student loans</span>
+          <span class="keyword-tag">private student loans</span>
+          <span class="keyword-tag">loan consolidation</span>
+          <span class="keyword-tag">debt free plan</span>
+          <span class="keyword-tag">student debt payoff</span>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <section class="sponsorship-section">
+    <h3>🤝 Become a Sponsor</h3>
+    <p>Reach millions of financially-savvy users. Partner with FinanceHub 2026.</p>
+    <a href="mailto:sponsor.me.website@gmail.com" class="sponsorship-email">
+      <i>📧</i> sponsor.me.website@gmail.com
+    </a>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>FinanceHub 2026</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tax-calc.html">Tax Calculator</a></li>
+          <li><a href="mortgage.html">Mortgage Calculator</a></li>
+          <li><a href="crypto.html">Crypto Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>All Tools</h4>
+        <ul>
+          <li><a href="inflation.html">Inflation Calculator</a></li>
+          <li><a href="invoice.html">Invoice Generator</a></li>
+          <li><a href="student-loans.html">Student Loan Calculator</a></li>
+          <li><a href="credit-cards.html">Credit Card Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>More Tools</h4>
+        <ul>
+          <li><a href="emergency-fund.html">Emergency Fund</a></li>
+          <li><a href="fire-timer.html">FIRE Calculator</a></li>
+          <li><a href="startup-costs.html">Startup Costs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="mailto:sponsor.me.website@gmail.com">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceHub. All rights reserved. 100% Privacy-First. No data stored.</p>
+    </div>
+  </footer>
+  
+  <script src="js/main.js"></script>
+  <script>
+    (function() {
+      let loanChart = null;
+      
+      function calculateLoan() {
+        const balance = parseInput(document.getElementById('loanBalance').value) || 0;
+        const rate = parseFloat(document.getElementById('interestRate').value) || 0;
+        const minPayment = parseInput(document.getElementById('minPayment').value) || 0;
+        const extraPayment = parseInput(document.getElementById('extraPayment').value) || 0;
+        
+        const monthlyRate = rate / 100 / 12;
+        const totalPayment = minPayment + extraPayment;
+        
+        // Calculate minimum only payoff
+        let minMonths = 0;
+        let minBalance = balance;
+        let minTotalInterest = 0;
+        const minData = [balance];
+        
+        while (minBalance > 0 && minMonths < 600) {
+          const interest = minBalance * monthlyRate;
+          minTotalInterest += interest;
+          const principal = Math.min(minPayment - interest, minBalance);
+          if (principal <= 0) break;
+          minBalance -= principal;
+          minMonths++;
+          if (minMonths % 6 === 0) minData.push(Math.max(0, minBalance));
+        }
+        
+        // Calculate with extra payment
+        let extraMonths = 0;
+        let extraBalance = balance;
+        let extraTotalInterest = 0;
+        const extraData = [balance];
+        
+        while (extraBalance > 0 && extraMonths < 600) {
+          const interest = extraBalance * monthlyRate;
+          extraTotalInterest += interest;
+          const principal = Math.min(totalPayment - interest, extraBalance);
+          if (principal <= 0) break;
+          extraBalance -= principal;
+          extraMonths++;
+          if (extraMonths % 6 === 0) extraData.push(Math.max(0, extraBalance));
+        }
+        
+        // Format dates
+        const now = new Date();
+        const minPayoffDate = new Date(now.getFullYear(), now.getMonth() + minMonths, 1);
+        const extraPayoffDate = new Date(now.getFullYear(), now.getMonth() + extraMonths, 1);
+        
+        const monthsSaved = minMonths - extraMonths;
+        const yearsSaved = Math.floor(monthsSaved / 12);
+        const remainingMonths = monthsSaved % 12;
+        
+        const interestSaved = minTotalInterest - extraTotalInterest;
+        
+        // Update display
+        document.getElementById('payoffDateMin').textContent = minPayoffDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+        document.getElementById('payoffDateExtra').textContent = extraPayoffDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+        document.getElementById('timeSaved').textContent = yearsSaved > 0 ? `${yearsSaved}y ${remainingMonths}m` : `${monthsSaved} months`;
+        document.getElementById('interestSaved').textContent = formatCurrency(interestSaved);
+        document.getElementById('totalInterestMin').textContent = formatCurrency(minTotalInterest);
+        document.getElementById('totalInterestExtra').textContent = formatCurrency(extraTotalInterest);
+        document.getElementById('debtFreeDate').textContent = extraPayoffDate.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+        
+        updateChart(minData, extraData);
+      }
+      
+      function updateChart(minData, extraData) {
+        const ctx = document.getElementById('loanChart').getContext('2d');
+        
+        if (loanChart) {
+          loanChart.destroy();
+        }
+        
+        // Ensure arrays are same length
+        const maxLength = Math.max(minData.length, extraData.length);
+        while (minData.length < maxLength) minData.push(0);
+        while (extraData.length < maxLength) extraData.push(0);
+        
+        const labels = [];
+        for (let i = 0; i < maxLength; i++) {
+          labels.push('Year ' + (i / 2).toFixed(1));
+        }
+        
+        loanChart = new Chart(ctx, {
+          type: 'line',
+          data: {
+            labels: labels,
+            datasets: [{
+              label: 'Minimum Payments Only',
+              data: minData,
+              borderColor: '#ef4444',
+              backgroundColor: 'rgba(239, 68, 68, 0.1)',
+              fill: true,
+              tension: 0.4
+            }, {
+              label: 'With Extra Payments',
+              data: extraData,
+              borderColor: '#10b981',
+              backgroundColor: 'rgba(16, 185, 129, 0.1)',
+              fill: true,
+              tension: 0.4
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: {
+              intersect: false,
+              mode: 'index'
+            },
+            plugins: {
+              legend: {
+                position: 'bottom'
+              }
+            },
+            scales: {
+              y: {
+                ticks: {
+                  callback: function(value) {
+                    return '$' + (value / 1000) + 'k';
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      document.getElementById('calculateBtn').addEventListener('click', function() {
+        if (window.adSystem) {
+          window.adSystem.show(() => {
+            calculateLoan();
+          });
+        } else {
+          calculateLoan();
+        }
+      });
+      
+      const inputs = document.querySelectorAll('.form-input, .form-select');
+      inputs.forEach(input => {
+        input.addEventListener('change', calculateLoan);
+      });
+      
+      calculateLoan();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credit Card Rewards Calculator 2026 | Best Card Comparison | FinanceHub</title>
+  <meta name="description" content="Free Credit Card Rewards Calculator 2026. Compare credit cards, calculate cashback and points value, and find the best card for your spending. Maximize your rewards.">
+  <meta name="keywords" content="credit card rewards calculator, cashback calculator, points value calculator, best credit card, credit card comparison, rewards credit card, travel rewards calculator, credit card optimizer, cashback credit card, points credit card, credit card benefits, annual fee calculator, credit card value">
+  <meta name="author" content="FinanceHub 2026">
+  <meta name="robots" content="index, follow">
+  
+  <link rel="canonical" href="https://financehub2026.com/credit-cards.html">
+  <meta property="og:title" content="Credit Card Rewards Calculator 2026">
+  <meta property="og:description" content="Compare credit cards and maximize your rewards with our calculator.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://financehub2026.com/credit-cards.html">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Credit Card Rewards Calculator 2026",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Compare credit card rewards, calculate cashback and points value, and find the best card for your spending patterns."
+  }
+  </script>
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2310b981' rx='15' width='100' height='100'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='%23fff'>FH</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+    <p class="loading-text">Finding your best credit card...</p>
+    <div class="ad-container" id="adContainer">
+      <p class="ad-label">Sponsored</p>
+      <div class="ad-placeholder">
+        <i>💳</i>
+        <p>Advertisement Space</p>
+        <small>Contact us at sponsor.me.website@gmail.com</small>
+      </div>
+    </div>
+  </div>
+  
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo"><span class="logo-icon">FH</span>FinanceHub</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="tax-calc.html">Tax Calc</a>
+        <a href="mortgage.html">Mortgage</a>
+        <a href="crypto.html">Crypto</a>
+        <a href="inflation.html">Inflation</a>
+        <a href="invoice.html">Invoice</a>
+        <a href="student-loans.html">Student Loans</a>
+        <a href="credit-cards.html" class="text-accent">Credit Cards</a>
+        <a href="emergency-fund.html">Emergency Fund</a>
+        <a href="fire-timer.html">FIRE Timer</a>
+        <a href="startup-costs.html">Startup Costs</a>
+      </div>
+    </div>
+  </nav>
+  
+  <main class="main-content">
+    <div class="tool-container">
+      <header class="tool-header">
+        <h1>Credit Card Rewards Optimizer</h1>
+        <p>Compare credit cards side-by-side, calculate your annual rewards value, and find the perfect card for your spending habits. Maximize cashback, points, and travel rewards.</p>
+      </header>
+      
+      <div class="tool-grid">
+        <div class="glass-card">
+          <h2 class="card-title"><i>💳</i> Your Monthly Spending</h2>
+          
+          <div class="form-group">
+            <label class="form-label">Groceries ($/month)</label>
+            <input type="text" class="form-input" id="spendGroceries" placeholder="500" value="500">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Dining/Restaurants ($/month)</label>
+            <input type="text" class="form-input" id="spendDining" placeholder="300" value="300">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Gas ($/month)</label>
+            <input type="text" class="form-input" id="spendGas" placeholder="200" value="200">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Travel ($/month)</label>
+            <input type="text" class="form-input" id="spendTravel" placeholder="200" value="200">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Other Purchases ($/month)</label>
+            <input type="text" class="form-input" id="spendOther" placeholder="800" value="800">
+          </div>
+          
+          <div class="result-item mt-3">
+            <div class="result-label">Total Monthly Spending</div>
+            <div class="result-value" id="totalSpending">$2,000</div>
+          </div>
+          
+          <h3 style="font-size: 1rem; margin: 1.5rem 0 1rem; color: var(--accent);">Card A</h3>
+          
+          <div class="form-group">
+            <label class="form-label">Card Name</label>
+            <input type="text" class="form-input" id="cardAName" placeholder="Card A" value="Flat Cashback Card">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Annual Fee ($)</label>
+            <input type="text" class="form-input" id="cardAFee" placeholder="0" value="0">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Groceries Reward (%)</label>
+            <input type="text" class="form-input" id="cardAGroceries" placeholder="2" value="2">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Dining Reward (%)</label>
+            <input type="text" class="form-input" id="cardADining" placeholder="2" value="2">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Gas Reward (%)</label>
+            <input type="text" class="form-input" id="cardAGas" placeholder="2" value="2">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Travel Reward (%)</label>
+            <input type="text" class="form-input" id="cardATravel" placeholder="2" value="2">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Other Purchases (%)</label>
+            <input type="text" class="form-input" id="cardAOther" placeholder="2" value="2">
+          </div>
+          
+          <h3 style="font-size: 1rem; margin: 1.5rem 0 1rem; color: var(--accent);">Card B</h3>
+          
+          <div class="form-group">
+            <label class="form-label">Card Name</label>
+            <input type="text" class="form-input" id="cardBName" placeholder="Card B" value="Category Rewards Card">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Annual Fee ($)</label>
+            <input type="text" class="form-input" id="cardBFee" placeholder="95" value="95">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Groceries Reward (%)</label>
+            <input type="text" class="form-input" id="cardBGroceries" placeholder="6" value="6">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Dining Reward (%)</label>
+            <input type="text" class="form-input" id="cardBDining" placeholder="4" value="4">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Gas Reward (%)</label>
+            <input type="text" class="form-input" id="cardBGas" placeholder="3" value="3">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Travel Reward (%)</label>
+            <input type="text" class="form-input" id="cardBTravel" placeholder="5" value="5">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Other Purchases (%)</label>
+            <input type="text" class="form-input" id="cardBOther" placeholder="1" value="1">
+          </div>
+          
+          <button class="btn btn-primary btn-full" id="calculateBtn">
+            <i>🧮</i> Compare Cards
+          </button>
+        </div>
+        
+        <div class="glass-card">
+          <h2 class="card-title"><i>📊</i> Rewards Comparison</h2>
+          
+          <div class="result-grid">
+            <div class="result-item">
+              <div class="result-label">Card A Annual Value</div>
+              <div class="result-value" id="cardAValue">$480</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Card B Annual Value</div>
+              <div class="result-value" id="cardBValue">$781</div>
+            </div>
+          </div>
+          
+          <div class="result-item" style="background: rgba(16, 185, 129, 0.1); border-color: var(--accent);">
+            <div class="result-label">Winner: Better Card</div>
+            <div class="result-value positive" id="winnerCard" style="font-size: 1.5rem;">Category Rewards Card</div>
+            <div style="color: var(--accent); margin-top: 0.5rem;" id="annualDifference">+$301 more per year</div>
+          </div>
+          
+          <div class="result-grid mt-3">
+            <div class="result-item">
+              <div class="result-label">Card A (Net Value)</div>
+              <div class="result-value" id="cardANet">$480</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Card B (Net Value)</div>
+              <div class="result-value positive" id="cardBNet">$686</div>
+            </div>
+          </div>
+          
+          <div class="chart-container">
+            <canvas id="rewardsChart"></canvas>
+          </div>
+          
+          <div class="result-item mt-3" style="background: rgba(59, 130, 246, 0.1); border-color: var(--info);">
+            <div class="result-label">💡 Pro Tip</div>
+            <div style="color: var(--text-secondary); margin-top: 0.5rem; font-size: 0.9rem;">
+              Consider using multiple cards to maximize rewards in each category.
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <section class="educational-section">
+        <h2>Maximizing Credit Card Rewards: A Complete Strategy Guide</h2>
+        
+        <p>Credit card rewards can provide significant value when used strategically. From cashback to travel points, the right cards can earn you hundreds or even thousands of dollars annually. This guide covers everything you need to know about choosing, using, and maximizing credit card rewards.</p>
+        
+        <h3>Types of Credit Card Rewards</h3>
+        
+        <p>Cashback cards return a percentage of your spending as statement credits, direct deposits, or checks. They're simple and flexible—cash is universally valuable. Points cards earn points that can be redeemed for various rewards, often with bonus categories for travel, dining, or groceries. Travel cards specifically earn miles or points for airline and hotel programs.</p>
+        
+        <p>Each type has advantages. Cashback offers simplicity and guaranteed value. Points can offer higher redemption value when transferred to travel partners. Travel cards often include valuable perks like free checked bags, lounge access, and travel insurance. Choose based on your preferences and spending patterns.</p>
+        
+        <h3>Understanding Reward Structures</h3>
+        
+        <p>Flat-rate cards offer the same reward percentage on all purchases, typically 1.5% to 2%. These are simple and good for people who don't want to track categories. Tiered cards offer bonus rewards in specific categories like groceries, dining, or gas, often 3-6%, with 1% on everything else. Rotating category cards offer 5% in categories that change quarterly.</p>
+        
+        <p>Many cards also offer sign-up bonuses worth hundreds of dollars after meeting minimum spending requirements. These bonuses can significantly impact the first-year value of a card. When comparing cards, factor in both ongoing rewards and any sign-up bonuses.</p>
+        
+        <h3>Calculating the True Value of Rewards</h3>
+        
+        <p>To compare cards fairly, calculate the net annual value: total rewards earned minus annual fees. A card with a $95 annual fee that earns $500 in rewards provides $405 in net value—better than a no-fee card earning $300. However, you must actually use the benefits to justify the fee.</p>
+        
+        <p>Points and miles values vary by redemption method. Travel redemptions typically offer 1-2 cents per point, while cashback might offer only 0.6-1 cent. Research typical redemption values for cards you're considering. Our calculator helps you compare different reward structures based on your actual spending.</p>
+        
+        <h3>Strategic Card Combinations</h3>
+        
+        <p>Using multiple cards strategically can maximize rewards. One approach is to have a card for each major spending category: groceries, dining, gas, travel, and a flat-rate card for everything else. This requires more management but can increase total rewards significantly.</p>
+        
+        <p>Another strategy is pairing a premium travel card with a no-fee card from the same issuer. Use the premium card for travel and to access perks, while using the no-fee card for non-bonus spending. Many issuers allow transferring points between cards, maximizing flexibility.</p>
+        
+        <h3>The Importance of Redemption Strategy</h3>
+        
+        <p>Earning rewards is only half the battle—redeeming them effectively is equally important. Travel points often provide the best value when transferred to airline or hotel partners rather than used for statement credits. However, this requires flexibility and planning.</p>
+        
+        <p>Cashback is straightforward but consider whether statement credits, direct deposits, or gift cards offer the best value. Some cards offer bonus value when redeeming for specific categories. Always calculate the cents-per-point value of your redemption to ensure you're getting fair value.</p>
+        
+        <h3>Avoiding Common Rewards Mistakes</h3>
+        
+        <p>The biggest mistake is carrying a balance—interest charges quickly erase any rewards earned. Always pay your statement balance in full each month. Another mistake is overspending to earn rewards. Spending $100 you wouldn't have spent to earn $2 in cashback is a losing proposition.</p>
+        
+        <p>Don't ignore annual fees without calculating whether the benefits justify the cost. Many people keep cards they don't use because closing them might affect credit scores. Consider downgrading to a no-fee version instead of closing, or use the card occasionally to keep it active.</p>
+        
+        <h3>Credit Score Considerations</h3>
+        
+        <p>Applying for multiple cards can temporarily lower your credit score due to hard inquiries. However, having multiple cards can improve your credit utilization ratio, which benefits your score. The key is responsible use: paying on time and keeping balances low.</p>
+        
+        <p>If you're building credit or planning a major loan application soon, be strategic about new applications. Wait until after your mortgage or auto loan is approved before applying for new rewards cards. Once your credit is established, the impact of occasional applications is minimal.</p>
+        
+        <h3>Protecting and Maximizing Your Rewards</h3>
+        
+        <p>Monitor your accounts for unauthorized charges and report them immediately. Most cards offer zero liability for fraud, but you must report it promptly. Keep track of annual fee dates and evaluate whether to keep or cancel cards before fees hit.</p>
+        
+        <p>Watch for limited-time offers and category bonuses. Many cards offer additional rewards during promotional periods. Some shopping portals offer extra points for online purchases. Stack these opportunities when possible for maximum rewards.</p>
+        
+        <h3>Using Our Credit Card Calculator</h3>
+        
+        <p>Input your monthly spending by category and compare up to two cards side-by-side. Enter each card's reward rates and annual fees to see which provides better net value. The calculator shows annual rewards value, net value after fees, and recommends the better card for your spending pattern.</p>
+        
+        <p>Use this tool to evaluate cards you're considering or to optimize your current card strategy. Remember that the best card depends on your specific spending patterns—what's best for someone else may not be best for you.</p>
+      </section>
+      
+      <section class="keywords-section">
+        <h4>Related Credit Card Topics</h4>
+        <div class="keywords-list">
+          <span class="keyword-tag">credit card rewards</span>
+          <span class="keyword-tag">cashback calculator</span>
+          <span class="keyword-tag">points value</span>
+          <span class="keyword-tag">best credit card</span>
+          <span class="keyword-tag">travel rewards</span>
+          <span class="keyword-tag">credit card comparison</span>
+          <span class="keyword-tag">annual fee</span>
+          <span class="keyword-tag">signup bonus</span>
+          <span class="keyword-tag">reward categories</span>
+          <span class="keyword-tag">credit card strategy</span>
+          <span class="keyword-tag">points redemption</span>
+          <span class="keyword-tag">miles calculator</span>
+          <span class="keyword-tag">credit card perks</span>
+          <span class="keyword-tag">flat rate cashback</span>
+          <span class="keyword-tag">tiered rewards</span>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <section class="sponsorship-section">
+    <h3>🤝 Become a Sponsor</h3>
+    <p>Reach millions of financially-savvy users. Partner with FinanceHub 2026.</p>
+    <a href="mailto:sponsor.me.website@gmail.com" class="sponsorship-email">
+      <i>📧</i> sponsor.me.website@gmail.com
+    </a>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>FinanceHub 2026</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tax-calc.html">Tax Calculator</a></li>
+          <li><a href="mortgage.html">Mortgage Calculator</a></li>
+          <li><a href="crypto.html">Crypto Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>All Tools</h4>
+        <ul>
+          <li><a href="inflation.html">Inflation Calculator</a></li>
+          <li><a href="invoice.html">Invoice Generator</a></li>
+          <li><a href="student-loans.html">Student Loan Calculator</a></li>
+          <li><a href="credit-cards.html">Credit Card Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>More Tools</h4>
+        <ul>
+          <li><a href="emergency-fund.html">Emergency Fund</a></li>
+          <li><a href="fire-timer.html">FIRE Calculator</a></li>
+          <li><a href="startup-costs.html">Startup Costs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="mailto:sponsor.me.website@gmail.com">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceHub. All rights reserved. 100% Privacy-First. No data stored.</p>
+    </div>
+  </footer>
+  
+  <script src="js/main.js"></script>
+  <script>
+    (function() {
+      let rewardsChart = null;
+      
+      function calculateRewards() {
+        // Spending
+        const spendGroceries = parseInput(document.getElementById('spendGroceries').value) || 0;
+        const spendDining = parseInput(document.getElementById('spendDining').value) || 0;
+        const spendGas = parseInput(document.getElementById('spendGas').value) || 0;
+        const spendTravel = parseInput(document.getElementById('spendTravel').value) || 0;
+        const spendOther = parseInput(document.getElementById('spendOther').value) || 0;
+        
+        const totalSpending = spendGroceries + spendDining + spendGas + spendTravel + spendOther;
+        document.getElementById('totalSpending').textContent = formatCurrency(totalSpending);
+        
+        // Card A
+        const cardAName = document.getElementById('cardAName').value || 'Card A';
+        const cardAFee = parseInput(document.getElementById('cardAFee').value) || 0;
+        const cardAGroceries = parseFloat(document.getElementById('cardAGroceries').value) || 0;
+        const cardADining = parseFloat(document.getElementById('cardADining').value) || 0;
+        const cardAGas = parseFloat(document.getElementById('cardAGas').value) || 0;
+        const cardATravel = parseFloat(document.getElementById('cardATravel').value) || 0;
+        const cardAOther = parseFloat(document.getElementById('cardAOther').value) || 0;
+        
+        const cardAValue = (
+          spendGroceries * cardAGroceries / 100 +
+          spendDining * cardADining / 100 +
+          spendGas * cardAGas / 100 +
+          spendTravel * cardATravel / 100 +
+          spendOther * cardAOther / 100
+        ) * 12;
+        
+        // Card B
+        const cardBName = document.getElementById('cardBName').value || 'Card B';
+        const cardBFee = parseInput(document.getElementById('cardBFee').value) || 0;
+        const cardBGroceries = parseFloat(document.getElementById('cardBGroceries').value) || 0;
+        const cardBDining = parseFloat(document.getElementById('cardBDining').value) || 0;
+        const cardBGas = parseFloat(document.getElementById('cardBGas').value) || 0;
+        const cardBTravel = parseFloat(document.getElementById('cardBTravel').value) || 0;
+        const cardBOther = parseFloat(document.getElementById('cardBOther').value) || 0;
+        
+        const cardBValue = (
+          spendGroceries * cardBGroceries / 100 +
+          spendDining * cardBDining / 100 +
+          spendGas * cardBGas / 100 +
+          spendTravel * cardBTravel / 100 +
+          spendOther * cardBOther / 100
+        ) * 12;
+        
+        const cardANet = cardAValue - cardAFee;
+        const cardBNet = cardBValue - cardBFee;
+        
+        // Update display
+        document.getElementById('cardAValue').textContent = formatCurrency(cardAValue);
+        document.getElementById('cardBValue').textContent = formatCurrency(cardBValue);
+        document.getElementById('cardANet').textContent = formatCurrency(cardANet);
+        document.getElementById('cardBNet').textContent = formatCurrency(cardBNet);
+        
+        // Winner
+        const winnerEl = document.getElementById('winnerCard');
+        const diffEl = document.getElementById('annualDifference');
+        
+        if (cardANet > cardBNet) {
+          winnerEl.textContent = cardAName;
+          winnerEl.className = 'result-value positive';
+          diffEl.textContent = '+' + formatCurrency(cardANet - cardBNet) + ' more per year';
+        } else {
+          winnerEl.textContent = cardBName;
+          winnerEl.className = 'result-value positive';
+          diffEl.textContent = '+' + formatCurrency(cardBNet - cardANet) + ' more per year';
+        }
+        
+        updateChart(cardAName, cardANet, cardBName, cardBNet);
+      }
+      
+      function updateChart(nameA, valueA, nameB, valueB) {
+        const ctx = document.getElementById('rewardsChart').getContext('2d');
+        
+        if (rewardsChart) {
+          rewardsChart.destroy();
+        }
+        
+        rewardsChart = new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: [nameA, nameB],
+            datasets: [{
+              label: 'Annual Net Value',
+              data: [valueA, valueB],
+              backgroundColor: [
+                '#3b82f6',
+                '#10b981'
+              ],
+              borderRadius: 8
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                display: false
+              }
+            },
+            scales: {
+              y: {
+                ticks: {
+                  callback: function(value) {
+                    return '$' + value;
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      document.getElementById('calculateBtn').addEventListener('click', function() {
+        if (window.adSystem) {
+          window.adSystem.show(() => {
+            calculateRewards();
+          });
+        } else {
+          calculateRewards();
+        }
+      });
+      
+      const inputs = document.querySelectorAll('.form-input');
+      inputs.forEach(input => {
+        input.addEventListener('change', calculateRewards);
+      });
+      
+      calculateRewards();
+    })();
+  </script>
+</body>
+</html>

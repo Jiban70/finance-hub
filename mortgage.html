@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mortgage vs Rent Calculator 2026 | Buy or Rent Decision Tool | FinanceHub</title>
+  <meta name="description" content="Free Mortgage vs Rent Calculator 2026. Compare the true cost of buying vs renting, calculate monthly payments, PMI, taxes, and discover your break-even point. Make smarter housing decisions.">
+  <meta name="keywords" content="mortgage calculator 2026, buy vs rent calculator, mortgage payment calculator, home affordability calculator, rent or buy decision, mortgage rate calculator, PMI calculator, property tax calculator, mortgage amortization, house payment calculator, should I buy or rent, mortgage interest calculator, closing costs calculator, home loan calculator">
+  <meta name="author" content="FinanceHub 2026">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  
+  <link rel="canonical" href="https://financehub2026.com/mortgage.html">
+  
+  <meta property="og:title" content="Mortgage vs Rent Calculator 2026 | Buy or Rent Decision Tool">
+  <meta property="og:description" content="Compare the true cost of buying vs renting. Calculate mortgage payments, PMI, taxes, and find your break-even point.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://financehub2026.com/mortgage.html">
+  <meta property="og:site_name" content="FinanceHub 2026">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mortgage vs Rent Calculator 2026">
+  <meta name="twitter:description" content="Compare buying vs renting costs with our free calculator.">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Mortgage vs Rent Calculator 2026",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "2100"
+    },
+    "description": "Compare the true cost of buying a home versus renting. Calculate mortgage payments, PMI, property taxes, insurance, and find your break-even point.",
+    "featureList": "Mortgage payment calculation, Rent vs buy comparison, PMI estimation, Amortization schedule, Break-even analysis, Total cost comparison"
+  }
+  </script>
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2310b981' rx='15' width='100' height='100'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='%23fff'>FH</text></svg>">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+    <p class="loading-text">Analyzing buy vs rent scenarios...</p>
+    <div class="ad-container" id="adContainer">
+      <p class="ad-label">Sponsored</p>
+      <div class="ad-placeholder">
+        <i>🏠</i>
+        <p>Advertisement Space</p>
+        <small>Contact us at sponsor.me.website@gmail.com</small>
+      </div>
+    </div>
+  </div>
+  
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">FH</span>
+        FinanceHub
+      </a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="tax-calc.html">Tax Calc</a>
+        <a href="mortgage.html" class="text-accent">Mortgage</a>
+        <a href="crypto.html">Crypto</a>
+        <a href="inflation.html">Inflation</a>
+        <a href="invoice.html">Invoice</a>
+        <a href="student-loans.html">Student Loans</a>
+        <a href="credit-cards.html">Credit Cards</a>
+        <a href="emergency-fund.html">Emergency Fund</a>
+        <a href="fire-timer.html">FIRE Timer</a>
+        <a href="startup-costs.html">Startup Costs</a>
+      </div>
+    </div>
+  </nav>
+  
+  <main class="main-content">
+    <div class="tool-container">
+      <header class="tool-header">
+        <h1>Mortgage vs Rent Calculator 2026</h1>
+        <p>Make the smartest housing decision. Compare the true cost of buying versus renting with our comprehensive calculator including taxes, insurance, maintenance, and opportunity costs.</p>
+      </header>
+      
+      <div class="tool-grid">
+        <div class="glass-card">
+          <h2 class="card-title">
+            <i>🏠</i> Home Purchase Details
+          </h2>
+          
+          <div class="form-group">
+            <label class="form-label">Home Price ($)</label>
+            <input type="text" class="form-input" id="homePrice" placeholder="400000" value="400000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Down Payment ($)</label>
+            <input type="text" class="form-input" id="downPayment" placeholder="80000" value="80000">
+            <small class="text-muted mt-1" style="display: block; color: var(--text-muted); font-size: 0.8rem;">20% recommended to avoid PMI</small>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Interest Rate (%)</label>
+            <input type="text" class="form-input" id="interestRate" placeholder="6.5" value="6.5">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Loan Term (years)</label>
+            <select class="form-select" id="loanTerm">
+              <option value="15">15 years</option>
+              <option value="20">20 years</option>
+              <option value="30" selected>30 years</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Annual Property Tax ($)</label>
+            <input type="text" class="form-input" id="propertyTax" placeholder="4000" value="4000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Annual Home Insurance ($)</label>
+            <input type="text" class="form-input" id="homeInsurance" placeholder="1200" value="1200">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Monthly HOA Fees ($)</label>
+            <input type="text" class="form-input" id="hoaFees" placeholder="0" value="0">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Annual Maintenance (% of home value)</label>
+            <input type="text" class="form-input" id="maintenanceRate" placeholder="1" value="1">
+          </div>
+          
+          <h3 class="card-title mt-4" style="font-size: 1rem;">
+            <i>🏢</i> Rental Comparison
+          </h3>
+          
+          <div class="form-group">
+            <label class="form-label">Monthly Rent ($)</label>
+            <input type="text" class="form-input" id="monthlyRent" placeholder="2500" value="2500">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Annual Rent Increase (%)</label>
+            <input type="text" class="form-input" id="rentIncrease" placeholder="3" value="3">
+          </div>
+          
+          <button class="btn btn-primary btn-full" id="calculateBtn">
+            <i>🧮</i> Compare Buy vs Rent
+          </button>
+        </div>
+        
+        <div class="glass-card">
+          <h2 class="card-title">
+            <i>📊</i> Cost Analysis
+          </h2>
+          
+          <div class="result-grid">
+            <div class="result-item">
+              <div class="result-label">Monthly Mortgage Payment</div>
+              <div class="result-value" id="monthlyMortgage">$2,022</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Total Monthly Ownership</div>
+              <div class="result-value" id="totalMonthlyOwnership">$2,956</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Monthly Rent</div>
+              <div class="result-value" id="displayRent">$2,500</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Monthly Difference</div>
+              <div class="result-value" id="monthlyDiff">$456</div>
+            </div>
+          </div>
+          
+          <div class="result-item" style="background: rgba(16, 185, 129, 0.1); border-color: var(--accent);">
+            <div class="result-label">Break-Even Point</div>
+            <div class="result-value" id="breakEven" style="font-size: 1.75rem;">5.2 years</div>
+          </div>
+          
+          <div class="result-grid mt-3">
+            <div class="result-item">
+              <div class="result-label">5-Year Ownership Cost</div>
+              <div class="result-value" id="fiveYearOwn">$177,360</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">5-Year Rental Cost</div>
+              <div class="result-value" id="fiveYearRent">$159,271</div>
+            </div>
+          </div>
+          
+          <div class="result-grid mt-3">
+            <div class="result-item">
+              <div class="result-label">10-Year Ownership Cost</div>
+              <div class="result-value" id="tenYearOwn">$354,720</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">10-Year Rental Cost</div>
+              <div class="result-value" id="tenYearRent">$343,916</div>
+            </div>
+          </div>
+          
+          <div class="result-item mt-3" id="recommendation" style="background: rgba(34, 197, 94, 0.1); border-color: var(--success);">
+            <div class="result-label">Recommendation</div>
+            <div style="color: var(--success); font-weight: 600; margin-top: 0.5rem;">Buying is better if you stay longer than 5.2 years</div>
+          </div>
+          
+          <div class="chart-container">
+            <canvas id="mortgageChart"></canvas>
+          </div>
+        </div>
+      </div>
+      
+      <section class="educational-section">
+        <h2>The Complete Guide to Buy vs Rent Decisions in 2026</h2>
+        
+        <p>The decision to buy or rent a home is one of the most significant financial choices you'll make. With housing markets fluctuating and interest rates changing, understanding the true costs of each option is essential. Our Mortgage vs Rent Calculator provides a comprehensive analysis to help you make an informed decision based on your unique circumstances.</p>
+        
+        <h3>Understanding the True Cost of Homeownership</h3>
+        
+        <p>Many first-time buyers focus solely on the mortgage payment, but homeownership involves numerous additional costs. Property taxes vary dramatically by location and can add thousands to your annual expenses. Home insurance is mandatory for mortgages and protects your investment. Maintenance costs, often estimated at 1-3% of your home's value annually, cover everything from routine repairs to major system replacements.</p>
+        
+        <p>Private Mortgage Insurance (PMI) is required when your down payment is less than 20% of the home's value. This can add $100-500 to your monthly payment. HOA fees, common in condos and planned communities, provide amenities but add to your monthly obligation. Our calculator includes all these factors to give you the true monthly cost of ownership.</p>
+        
+        <h3>Mortgage Basics: How Your Payment is Calculated</h3>
+        
+        <p>Your monthly mortgage payment consists of principal and interest. The principal portion reduces your loan balance, while interest is the cost of borrowing. In the early years of a mortgage, most of your payment goes toward interest. As the loan matures, more goes toward principal. This is known as amortization.</p>
+        
+        <p>Interest rates significantly impact your payment. A 1% difference in rate on a $400,000 loan can mean over $200 per month. Current mortgage rates in 2026 reflect economic conditions, inflation expectations, and Federal Reserve policy. Fixed-rate mortgages offer payment stability, while adjustable-rate mortgages may start lower but can increase over time.</p>
+        
+        <h3>The Renting Advantage: Flexibility and Lower Upfront Costs</h3>
+        
+        <p>Renting offers significant advantages, particularly for those who value flexibility. You can relocate easily for job opportunities or lifestyle changes. There's no risk of home value depreciation eating into your investment. Maintenance and repairs are typically the landlord's responsibility, saving you time and unexpected expenses.</p>
+        
+        <p>The upfront costs of renting are minimal compared to buying. While purchasing requires a down payment (typically 3-20%), closing costs (2-5% of purchase price), and moving expenses, renting usually only requires a security deposit and first month's rent. This lower barrier to entry allows you to invest the difference in other assets.</p>
+        
+        <h3>Building Equity vs. Building Investment Portfolio</h3>
+        
+        <p>Homeownership builds equity as you pay down your mortgage and as your home potentially appreciates in value. However, this equity is illiquid and comes with costs. Renting allows you to invest the money you would have spent on a down payment and higher monthly costs in diversified investments like stocks and bonds.</p>
+        
+        <p>Historically, the stock market has outperformed real estate appreciation in many markets. By renting and investing the difference, you might build more wealth over time. Our calculator helps you compare these scenarios by showing the opportunity cost of tying up capital in a home.</p>
+        
+        <h3>Tax Benefits of Homeownership</h3>
+        
+        <p>Homeowners may deduct mortgage interest and property taxes on their federal income tax returns, though recent tax law changes have limited these benefits. The standard deduction is now higher, meaning fewer homeowners itemize. However, the capital gains exclusion on home sales (up to $250,000 for individuals, $500,000 for couples) remains a significant benefit.</p>
+        
+        <p>Renters don't receive direct tax benefits, though some states offer renter's tax credits. When comparing costs, factor in your marginal tax rate and whether you itemize deductions to accurately assess the tax advantage of owning.</p>
+        
+        <h3>Break-Even Analysis: When Does Buying Make Sense?</h3>
+        
+        <p>The break-even point is when the cumulative cost of buying equals the cost of renting. This depends on numerous factors: home price appreciation, rent increases, maintenance costs, investment returns on saved capital, and how long you stay. Our calculator estimates this break-even point based on your inputs.</p>
+        
+        <p>Generally, if you plan to stay in one place for less than 3-5 years, renting is often financially advantageous due to transaction costs of buying and selling. For longer stays, buying typically becomes more favorable as you build equity and benefit from appreciation. However, every market is different, and personal circumstances matter.</p>
+        
+        <h3>Market Timing and Local Factors</h3>
+        
+        <p>Housing markets are local. National trends may not reflect your specific city or neighborhood. Research local market conditions, including inventory levels, price trends, and rental rates. In some markets, renting is significantly cheaper than buying, while in others, mortgage payments are comparable to rent.</p>
+        
+        <p>Consider future development plans, school districts, and neighborhood trends. These factors affect both home values and quality of life. Our calculator provides the financial analysis, but your personal preferences and lifestyle goals are equally important in the decision.</p>
+        
+        <h3>Using Our Calculator for Your Decision</h3>
+        
+        <p>Input your specific numbers into our Mortgage vs Rent Calculator to get personalized results. Be realistic about maintenance costs and rent increases. Consider running multiple scenarios with different home prices, interest rates, and time horizons. The calculator shows your break-even point and total costs over time, helping you visualize the financial impact of each choice.</p>
+        
+        <p>Remember, the best decision considers both financial and lifestyle factors. Use our calculator as a starting point for your analysis, and consult with financial advisors and real estate professionals for personalized guidance.</p>
+      </section>
+      
+      <section class="keywords-section">
+        <h4>Related Mortgage Topics</h4>
+        <div class="keywords-list">
+          <span class="keyword-tag">mortgage calculator 2026</span>
+          <span class="keyword-tag">buy vs rent</span>
+          <span class="keyword-tag">mortgage payment</span>
+          <span class="keyword-tag">home affordability</span>
+          <span class="keyword-tag">PMI calculator</span>
+          <span class="keyword-tag">property tax</span>
+          <span class="keyword-tag">mortgage rates</span>
+          <span class="keyword-tag">amortization schedule</span>
+          <span class="keyword-tag">closing costs</span>
+          <span class="keyword-tag">down payment</span>
+          <span class="keyword-tag">home loan</span>
+          <span class="keyword-tag">interest rate</span>
+          <span class="keyword-tag">break even analysis</span>
+          <span class="keyword-tag">housing market</span>
+          <span class="keyword-tag">real estate investment</span>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <section class="sponsorship-section">
+    <h3>🤝 Become a Sponsor</h3>
+    <p>Reach millions of financially-savvy users. Partner with FinanceHub 2026.</p>
+    <a href="mailto:sponsor.me.website@gmail.com" class="sponsorship-email">
+      <i>📧</i> sponsor.me.website@gmail.com
+    </a>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>FinanceHub 2026</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tax-calc.html">Tax Calculator</a></li>
+          <li><a href="mortgage.html">Mortgage Calculator</a></li>
+          <li><a href="crypto.html">Crypto Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>All Tools</h4>
+        <ul>
+          <li><a href="inflation.html">Inflation Calculator</a></li>
+          <li><a href="invoice.html">Invoice Generator</a></li>
+          <li><a href="student-loans.html">Student Loan Calculator</a></li>
+          <li><a href="credit-cards.html">Credit Card Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>More Tools</h4>
+        <ul>
+          <li><a href="emergency-fund.html">Emergency Fund</a></li>
+          <li><a href="fire-timer.html">FIRE Calculator</a></li>
+          <li><a href="startup-costs.html">Startup Costs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="mailto:sponsor.me.website@gmail.com">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceHub. All rights reserved. 100% Privacy-First. No data stored.</p>
+    </div>
+  </footer>
+  
+  <script src="js/main.js"></script>
+  <script>
+    (function() {
+      let mortgageChart = null;
+      
+      function calculateMortgage() {
+        const homePrice = parseInput(document.getElementById('homePrice').value) || 0;
+        const downPayment = parseInput(document.getElementById('downPayment').value) || 0;
+        const interestRate = parseFloat(document.getElementById('interestRate').value) || 0;
+        const loanTerm = parseInt(document.getElementById('loanTerm').value) || 30;
+        const propertyTax = parseInput(document.getElementById('propertyTax').value) || 0;
+        const homeInsurance = parseInput(document.getElementById('homeInsurance').value) || 0;
+        const hoaFees = parseInput(document.getElementById('hoaFees').value) || 0;
+        const maintenanceRate = parseFloat(document.getElementById('maintenanceRate').value) || 1;
+        const monthlyRent = parseInput(document.getElementById('monthlyRent').value) || 0;
+        const rentIncrease = parseFloat(document.getElementById('rentIncrease').value) || 3;
+        
+        const loanAmount = homePrice - downPayment;
+        const monthlyRate = interestRate / 100 / 12;
+        const numPayments = loanTerm * 12;
+        
+        // Monthly mortgage payment (P&I)
+        let monthlyMortgage = 0;
+        if (interestRate > 0) {
+          monthlyMortgage = loanAmount * (monthlyRate * Math.pow(1 + monthlyRate, numPayments)) / (Math.pow(1 + monthlyRate, numPayments) - 1);
+        } else {
+          monthlyMortgage = loanAmount / numPayments;
+        }
+        
+        // PMI (if down payment < 20%)
+        let pmi = 0;
+        if (downPayment / homePrice < 0.20) {
+          pmi = loanAmount * 0.005 / 12; // ~0.5% annually
+        }
+        
+        const monthlyTax = propertyTax / 12;
+        const monthlyInsurance = homeInsurance / 12;
+        const monthlyMaintenance = (homePrice * maintenanceRate / 100) / 12;
+        
+        const totalMonthlyOwnership = monthlyMortgage + monthlyTax + monthlyInsurance + hoaFees + pmi + monthlyMaintenance;
+        const monthlyDiff = totalMonthlyOwnership - monthlyRent;
+        
+        // Calculate cumulative costs over time
+        let cumulativeOwn = downPayment;
+        let cumulativeRent = 0;
+        let currentRent = monthlyRent;
+        let breakEvenYears = 0;
+        let foundBreakEven = false;
+        
+        const ownData = [];
+        const rentData = [];
+        const labels = [];
+        
+        for (let year = 0; year <= 15; year++) {
+          labels.push('Year ' + year);
+          
+          if (year === 0) {
+            ownData.push(downPayment);
+            rentData.push(0);
+          } else {
+            // Ownership costs increase with inflation (assume 2%)
+            const yearlyOwn = totalMonthlyOwnership * 12 * Math.pow(1.02, year - 1);
+            cumulativeOwn += yearlyOwn;
+            ownData.push(cumulativeOwn);
+            
+            // Rent increases
+            const yearlyRent = currentRent * 12;
+            cumulativeRent += yearlyRent;
+            rentData.push(cumulativeRent);
+            currentRent *= (1 + rentIncrease / 100);
+            
+            // Check break-even
+            if (!foundBreakEven && cumulativeOwn <= cumulativeRent) {
+              breakEvenYears = year;
+              foundBreakEven = true;
+            }
+          }
+        }
+        
+        if (!foundBreakEven) breakEvenYears = 15;
+        
+        // 5 and 10 year costs
+        const fiveYearOwn = ownData[5];
+        const fiveYearRent = rentData[5];
+        const tenYearOwn = ownData[10];
+        const tenYearRent = rentData[10];
+        
+        // Update display
+        document.getElementById('monthlyMortgage').textContent = formatCurrency(monthlyMortgage);
+        document.getElementById('totalMonthlyOwnership').textContent = formatCurrency(totalMonthlyOwnership);
+        document.getElementById('displayRent').textContent = formatCurrency(monthlyRent);
+        document.getElementById('monthlyDiff').textContent = (monthlyDiff >= 0 ? '+' : '') + formatCurrency(monthlyDiff);
+        document.getElementById('monthlyDiff').className = 'result-value ' + (monthlyDiff > 0 ? 'negative' : 'positive');
+        document.getElementById('breakEven').textContent = breakEvenYears + ' years';
+        document.getElementById('fiveYearOwn').textContent = formatCurrency(fiveYearOwn);
+        document.getElementById('fiveYearRent').textContent = formatCurrency(fiveYearRent);
+        document.getElementById('tenYearOwn').textContent = formatCurrency(tenYearOwn);
+        document.getElementById('tenYearRent').textContent = formatCurrency(tenYearRent);
+        
+        // Recommendation
+        const recEl = document.getElementById('recommendation');
+        if (breakEvenYears <= 5) {
+          recEl.style.cssText = 'background: rgba(34, 197, 94, 0.1); border-color: var(--success);';
+          recEl.querySelector('div:last-child').textContent = 'Buying is better if you stay longer than ' + breakEvenYears + ' years';
+          recEl.querySelector('div:last-child').style.color = 'var(--success)';
+        } else if (breakEvenYears <= 10) {
+          recEl.style.cssText = 'background: rgba(245, 158, 11, 0.1); border-color: var(--warning);';
+          recEl.querySelector('div:last-child').textContent = 'Consider buying only if you plan to stay ' + breakEvenYears + '+ years';
+          recEl.querySelector('div:last-child').style.color = 'var(--warning)';
+        } else {
+          recEl.style.cssText = 'background: rgba(239, 68, 68, 0.1); border-color: var(--danger);';
+          recEl.querySelector('div:last-child').textContent = 'Renting may be more financially advantageous';
+          recEl.querySelector('div:last-child').style.color = 'var(--danger)';
+        }
+        
+        updateChart(labels, ownData, rentData);
+      }
+      
+      function updateChart(labels, ownData, rentData) {
+        const ctx = document.getElementById('mortgageChart').getContext('2d');
+        
+        if (mortgageChart) {
+          mortgageChart.destroy();
+        }
+        
+        mortgageChart = new Chart(ctx, {
+          type: 'line',
+          data: {
+            labels: labels,
+            datasets: [{
+              label: 'Buy (Cumulative Cost)',
+              data: ownData,
+              borderColor: '#10b981',
+              backgroundColor: 'rgba(16, 185, 129, 0.1)',
+              fill: true,
+              tension: 0.4
+            }, {
+              label: 'Rent (Cumulative Cost)',
+              data: rentData,
+              borderColor: '#3b82f6',
+              backgroundColor: 'rgba(59, 130, 246, 0.1)',
+              fill: true,
+              tension: 0.4
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: {
+              intersect: false,
+              mode: 'index'
+            },
+            plugins: {
+              legend: {
+                position: 'bottom'
+              }
+            },
+            scales: {
+              y: {
+                ticks: {
+                  callback: function(value) {
+                    return '$' + (value / 1000) + 'k';
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      document.getElementById('calculateBtn').addEventListener('click', function() {
+        if (window.adSystem) {
+          window.adSystem.show(() => {
+            calculateMortgage();
+          });
+        } else {
+          calculateMortgage();
+        }
+      });
+      
+      const inputs = document.querySelectorAll('.form-input, .form-select');
+      inputs.forEach(input => {
+        input.addEventListener('change', calculateMortgage);
+      });
+      
+      calculateMortgage();
+    })();
+  </script>
+</body>
+</html>

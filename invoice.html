@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Invoice Generator 2026 | Professional Invoice Creator | FinanceHub</title>
+  <meta name="description" content="Free professional invoice generator. Create, customize, and download invoices in seconds. Add your logo, line items, taxes, and terms. Perfect for freelancers and small businesses.">
+  <meta name="keywords" content="invoice generator, free invoice creator, professional invoice template, invoice maker, online invoice, freelancer invoice, small business invoice, invoice PDF, billing software, create invoice online, invoice template free, custom invoice generator, invoice with logo, itemized invoice">
+  <meta name="author" content="FinanceHub 2026">
+  <meta name="robots" content="index, follow">
+  
+  <link rel="canonical" href="https://financehub2026.com/invoice.html">
+  
+  <meta property="og:title" content="Free Invoice Generator 2026 | Professional Invoice Creator">
+  <meta property="og:description" content="Create professional invoices in seconds. Free, customizable, and ready to download.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://financehub2026.com/invoice.html">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Free Invoice Generator 2026",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Create professional invoices with custom branding, line items, taxes, and terms. Download as PDF or print directly."
+  }
+  </script>
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2310b981' rx='15' width='100' height='100'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='%23fff'>FH</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .invoice-preview {
+      background: #fff;
+      color: #1e293b;
+      padding: 2rem;
+      border-radius: 12px;
+      min-height: 600px;
+    }
+    .invoice-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 2rem;
+    }
+    .invoice-company h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .invoice-company p {
+      color: #64748b;
+      font-size: 0.875rem;
+    }
+    .invoice-title {
+      text-align: right;
+    }
+    .invoice-title h2 {
+      font-size: 2rem;
+      color: #0f172a;
+      margin-bottom: 0.5rem;
+    }
+    .invoice-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .invoice-to h4, .invoice-info h4 {
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      color: #64748b;
+      margin-bottom: 0.5rem;
+    }
+    .invoice-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 2rem;
+    }
+    .invoice-table th {
+      background: #f1f5f9;
+      padding: 0.75rem;
+      text-align: left;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #475569;
+    }
+    .invoice-table td {
+      padding: 0.75rem;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .invoice-table .text-right {
+      text-align: right;
+    }
+    .invoice-totals {
+      display: flex;
+      justify-content: flex-end;
+    }
+    .invoice-totals table {
+      width: 300px;
+    }
+    .invoice-totals td {
+      padding: 0.5rem;
+    }
+    .invoice-totals .total-row {
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-top: 2px solid #0f172a;
+    }
+    .invoice-terms {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e2e8f0;
+    }
+    .invoice-terms h4 {
+      font-size: 0.875rem;
+      color: #64748b;
+      margin-bottom: 0.5rem;
+    }
+    .invoice-terms p {
+      font-size: 0.875rem;
+      color: #475569;
+    }
+    .line-item {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+      align-items: center;
+    }
+    .line-item input {
+      padding: 0.5rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: rgba(2, 6, 23, 0.5);
+      color: var(--text-primary);
+    }
+    .remove-item {
+      background: var(--danger);
+      color: white;
+      border: none;
+      padding: 0.5rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    @media print {
+      .navbar, .tool-header, .glass-card:first-child, .sponsorship-section, .footer, .btn {
+        display: none !important;
+      }
+      .invoice-preview {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+    <p class="loading-text">Generating your professional invoice...</p>
+    <div class="ad-container" id="adContainer">
+      <p class="ad-label">Sponsored</p>
+      <div class="ad-placeholder">
+        <i>📄</i>
+        <p>Advertisement Space</p>
+        <small>Contact us at sponsor.me.website@gmail.com</small>
+      </div>
+    </div>
+  </div>
+  
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo"><span class="logo-icon">FH</span>FinanceHub</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="tax-calc.html">Tax Calc</a>
+        <a href="mortgage.html">Mortgage</a>
+        <a href="crypto.html">Crypto</a>
+        <a href="inflation.html">Inflation</a>
+        <a href="invoice.html" class="text-accent">Invoice</a>
+        <a href="student-loans.html">Student Loans</a>
+        <a href="credit-cards.html">Credit Cards</a>
+        <a href="emergency-fund.html">Emergency Fund</a>
+        <a href="fire-timer.html">FIRE Timer</a>
+        <a href="startup-costs.html">Startup Costs</a>
+      </div>
+    </div>
+  </nav>
+  
+  <main class="main-content">
+    <div class="tool-container">
+      <header class="tool-header">
+        <h1>Professional Invoice Generator</h1>
+        <p>Create beautiful, professional invoices in seconds. Customize with your branding, add line items, calculate taxes automatically, and download as PDF.</p>
+      </header>
+      
+      <div class="tool-grid">
+        <div class="glass-card">
+          <h2 class="card-title"><i>⚙️</i> Invoice Details</h2>
+          
+          <h3 style="font-size: 1rem; margin: 1.5rem 0 1rem; color: var(--accent);">Your Business</h3>
+          
+          <div class="form-group">
+            <label class="form-label">Company Name</label>
+            <input type="text" class="form-input" id="companyName" placeholder="Your Company LLC" value="Your Company LLC">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Your Address</label>
+            <textarea class="form-input" id="companyAddress" rows="3" placeholder="123 Business St&#10;City, State 12345">123 Business St
+City, State 12345</textarea>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-input" id="companyEmail" placeholder="billing@yourcompany.com" value="billing@yourcompany.com">
+          </div>
+          
+          <h3 style="font-size: 1rem; margin: 1.5rem 0 1rem; color: var(--accent);">Bill To</h3>
+          
+          <div class="form-group">
+            <label class="form-label">Client Name</label>
+            <input type="text" class="form-input" id="clientName" placeholder="Client Company" value="Client Company">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Client Address</label>
+            <textarea class="form-input" id="clientAddress" rows="3" placeholder="456 Client Ave&#10;City, State 67890">456 Client Ave
+City, State 67890</textarea>
+          </div>
+          
+          <h3 style="font-size: 1rem; margin: 1.5rem 0 1rem; color: var(--accent);">Invoice Info</h3>
+          
+          <div class="form-group">
+            <label class="form-label">Invoice Number</label>
+            <input type="text" class="form-input" id="invoiceNumber" placeholder="INV-001" value="INV-001">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Invoice Date</label>
+            <input type="date" class="form-input" id="invoiceDate">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Due Date</label>
+            <input type="date" class="form-input" id="dueDate">
+          </div>
+          
+          <h3 style="font-size: 1rem; margin: 1.5rem 0 1rem; color: var(--accent);">Line Items</h3>
+          
+          <div id="lineItems">
+            <div class="line-item">
+              <input type="text" placeholder="Description" class="item-desc" value="Web Design Services">
+              <input type="number" placeholder="Qty" class="item-qty" value="10">
+              <input type="text" placeholder="Rate" class="item-rate" value="100">
+              <button class="remove-item" onclick="removeItem(this)">×</button>
+            </div>
+            <div class="line-item">
+              <input type="text" placeholder="Description" class="item-desc" value="Hosting Setup">
+              <input type="number" placeholder="Qty" class="item-qty" value="1">
+              <input type="text" placeholder="Rate" class="item-rate" value="250">
+              <button class="remove-item" onclick="removeItem(this)">×</button>
+            </div>
+          </div>
+          
+          <button class="btn btn-secondary btn-full mt-2" id="addItemBtn">
+            <i>+</i> Add Line Item
+          </button>
+          
+          <div class="form-group mt-3">
+            <label class="form-label">Tax Rate (%)</label>
+            <input type="text" class="form-input" id="taxRate" placeholder="8.5" value="8.5">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Payment Terms / Notes</label>
+            <textarea class="form-input" id="paymentTerms" rows="3" placeholder="Payment due within 30 days.">Payment due within 30 days. Thank you for your business!</textarea>
+          </div>
+          
+          <button class="btn btn-primary btn-full mt-3" id="updatePreviewBtn">
+            <i>👁️</i> Update Preview
+          </button>
+          
+          <button class="btn btn-secondary btn-full mt-2" onclick="window.print()">
+            <i>🖨️</i> Print / Save PDF
+          </button>
+        </div>
+        
+        <div class="glass-card" style="padding: 1rem;">
+          <h2 class="card-title"><i>📄</i> Invoice Preview</h2>
+          
+          <div class="invoice-preview" id="invoicePreview">
+            <div class="invoice-header">
+              <div class="invoice-company">
+                <h3 id="previewCompanyName">Your Company LLC</h3>
+                <p id="previewCompanyAddress">123 Business St<br>City, State 12345</p>
+                <p id="previewCompanyEmail">billing@yourcompany.com</p>
+              </div>
+              <div class="invoice-title">
+                <h2>INVOICE</h2>
+                <p><strong id="previewInvoiceNumber">INV-001</strong></p>
+              </div>
+            </div>
+            
+            <div class="invoice-details">
+              <div class="invoice-to">
+                <h4>Bill To:</h4>
+                <p><strong id="previewClientName">Client Company</strong></p>
+                <p id="previewClientAddress">456 Client Ave<br>City, State 67890</p>
+              </div>
+              <div class="invoice-info">
+                <h4>Invoice Details:</h4>
+                <p>Date: <span id="previewInvoiceDate"></span></p>
+                <p>Due Date: <span id="previewDueDate"></span></p>
+              </div>
+            </div>
+            
+            <table class="invoice-table">
+              <thead>
+                <tr>
+                  <th>Description</th>
+                  <th class="text-right">Quantity</th>
+                  <th class="text-right">Rate</th>
+                  <th class="text-right">Amount</th>
+                </tr>
+              </thead>
+              <tbody id="previewItems">
+              </tbody>
+            </table>
+            
+            <div class="invoice-totals">
+              <table>
+                <tr>
+                  <td>Subtotal:</td>
+                  <td class="text-right" id="previewSubtotal">$1,250.00</td>
+                </tr>
+                <tr>
+                  <td>Tax (<span id="previewTaxRate">8.5</span>%):</td>
+                  <td class="text-right" id="previewTax">$106.25</td>
+                </tr>
+                <tr class="total-row">
+                  <td><strong>Total:</strong></td>
+                  <td class="text-right"><strong id="previewTotal">$1,356.25</strong></td>
+                </tr>
+              </table>
+            </div>
+            
+            <div class="invoice-terms">
+              <h4>Terms & Notes</h4>
+              <p id="previewTerms">Payment due within 30 days. Thank you for your business!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <section class="educational-section">
+        <h2>The Complete Guide to Professional Invoicing</h2>
+        
+        <p>Creating professional invoices is essential for any business, from freelancers to established companies. A well-designed invoice not only ensures you get paid promptly but also reinforces your brand and builds trust with clients. This guide covers everything you need to know about creating effective invoices that get results.</p>
+        
+        <h3>Why Professional Invoicing Matters</h3>
+        
+        <p>Your invoice is often the last interaction you have with a client during a project cycle. A professional, clear invoice leaves a positive impression and increases the likelihood of timely payment. Conversely, confusing or unprofessional invoices can delay payments, create disputes, and damage your business relationships.</p>
+        
+        <p>Beyond professionalism, proper invoicing is crucial for legal and tax compliance. Invoices serve as official records of transactions, supporting your income reporting and providing documentation in case of audits. Well-organized invoices also make bookkeeping easier and help you track your business performance.</p>
+        
+        <h3>Essential Elements of Every Invoice</h3>
+        
+        <p>Every professional invoice should include several key elements. Your business name and contact information establish who is requesting payment. The client's information ensures the invoice reaches the right person. A unique invoice number helps both parties track the transaction and reference it in future communications.</p>
+        
+        <p>Dates are critical: the invoice date establishes when payment terms begin, and the due date sets clear expectations. Itemized line items show exactly what the client is paying for, building transparency and trust. Clear totals, including any taxes or discounts, eliminate confusion about the amount due.</p>
+        
+        <h3>Best Practices for Invoice Design</h3>
+        
+        <p>Clarity should be your top priority. Use a clean, readable font and organize information logically. Place the most important information—the total amount due and due date—prominently. Use tables for line items to make them easy to scan and understand.</p>
+        
+        <p>Branding your invoices with your logo and brand colors reinforces your professional image. However, avoid overly decorative designs that might distract from the essential information. White space is your friend; crowded invoices are harder to read and look less professional.</p>
+        
+        <h3>Setting Payment Terms</h3>
+        
+        <p>Payment terms specify when payment is expected and any penalties for late payment. Common terms include Net 15 (payment due in 15 days), Net 30 (payment due in 30 days), and Due on Receipt. Choose terms based on industry standards and your cash flow needs.</p>
+        
+        <p>Consider offering early payment discounts to encourage faster payment. A 2% discount for payment within 10 days (notated as 2/10 Net 30) can significantly improve your cash flow. Conversely, clearly state any late fees to discourage delayed payments. Always communicate terms upfront in your contract or agreement.</p>
+        
+        <h3>Handling Taxes on Invoices</h3>
+        
+        <p>Tax requirements vary by location and business type. In the United States, sales tax requirements depend on your state and the type of goods or services you provide. Some services are exempt from sales tax, while physical goods typically require tax collection.</p>
+        
+        <p>If you're required to collect sales tax, your invoice must clearly show the tax amount and rate. Keep accurate records of all tax collected for reporting purposes. For international clients, research VAT or GST requirements that may apply. When in doubt, consult with a tax professional to ensure compliance.</p>
+        
+        <h3>Digital vs Paper Invoices</h3>
+        
+        <p>Digital invoices have largely replaced paper invoices due to their convenience and lower cost. Email delivery is instant, free, and creates a digital trail. PDF invoices maintain consistent formatting across devices and can be easily stored and searched.</p>
+        
+        <p>However, some clients may still prefer or require paper invoices. Offer both options when possible. If sending paper invoices, use quality paper and professional envelopes. Consider certified mail for large invoices to ensure delivery and create proof of receipt.</p>
+        
+        <h3>Following Up on Unpaid Invoices</h3>
+        
+        <p>Despite your best efforts, some invoices will be paid late. Establish a follow-up process before you need it. Send a friendly reminder a few days before the due date. If payment doesn't arrive, follow up immediately after the due date with a polite but firm reminder.</p>
+        
+        <p>Escalate your follow-ups gradually: email, then phone call, then formal written notice. Document all communications in case you need to pursue legal action. For chronic late payers, consider requiring deposits or payment upfront for future work. Know when to involve a collections agency or small claims court for significant unpaid invoices.</p>
+        
+        <h3>Using Our Invoice Generator</h3>
+        
+        <p>Our free invoice generator makes creating professional invoices simple and fast. Enter your business and client information, add line items with quantities and rates, set your tax rate, and customize the payment terms. The live preview shows exactly how your invoice will look.</p>
+        
+        <p>Once your invoice is ready, print it directly or save it as a PDF to email to your client. The generator automatically calculates subtotals, taxes, and totals, eliminating math errors. All processing happens in your browser—your invoice data is never stored on our servers, ensuring complete privacy and security.</p>
+      </section>
+      
+      <section class="keywords-section">
+        <h4>Related Invoice Topics</h4>
+        <div class="keywords-list">
+          <span class="keyword-tag">invoice generator</span>
+          <span class="keyword-tag">free invoice</span>
+          <span class="keyword-tag">professional invoice</span>
+          <span class="keyword-tag">invoice template</span>
+          <span class="keyword-tag">freelancer invoice</span>
+          <span class="keyword-tag">small business billing</span>
+          <span class="keyword-tag">invoice PDF</span>
+          <span class="keyword-tag">online invoice maker</span>
+          <span class="keyword-tag">custom invoice</span>
+          <span class="keyword-tag">itemized invoice</span>
+          <span class="keyword-tag">payment terms</span>
+          <span class="keyword-tag">sales tax invoice</span>
+          <span class="keyword-tag">invoice software</span>
+          <span class="keyword-tag">billing template</span>
+          <span class="keyword-tag">business invoice</span>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <section class="sponsorship-section">
+    <h3>🤝 Become a Sponsor</h3>
+    <p>Reach millions of financially-savvy users. Partner with FinanceHub 2026.</p>
+    <a href="mailto:sponsor.me.website@gmail.com" class="sponsorship-email">
+      <i>📧</i> sponsor.me.website@gmail.com
+    </a>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>FinanceHub 2026</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tax-calc.html">Tax Calculator</a></li>
+          <li><a href="mortgage.html">Mortgage Calculator</a></li>
+          <li><a href="crypto.html">Crypto Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>All Tools</h4>
+        <ul>
+          <li><a href="inflation.html">Inflation Calculator</a></li>
+          <li><a href="invoice.html">Invoice Generator</a></li>
+          <li><a href="student-loans.html">Student Loan Calculator</a></li>
+          <li><a href="credit-cards.html">Credit Card Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>More Tools</h4>
+        <ul>
+          <li><a href="emergency-fund.html">Emergency Fund</a></li>
+          <li><a href="fire-timer.html">FIRE Calculator</a></li>
+          <li><a href="startup-costs.html">Startup Costs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="mailto:sponsor.me.website@gmail.com">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceHub. All rights reserved. 100% Privacy-First. No data stored.</p>
+    </div>
+  </footer>
+  
+  <script src="js/main.js"></script>
+  <script>
+    // Set default dates
+    document.getElementById('invoiceDate').valueAsDate = new Date();
+    const dueDate = new Date();
+    dueDate.setDate(dueDate.getDate() + 30);
+    document.getElementById('dueDate').valueAsDate = dueDate;
+    
+    function updatePreview() {
+      document.getElementById('previewCompanyName').textContent = document.getElementById('companyName').value || 'Your Company';
+      document.getElementById('previewCompanyAddress').innerHTML = (document.getElementById('companyAddress').value || '').replace(/\n/g, '<br>');
+      document.getElementById('previewCompanyEmail').textContent = document.getElementById('companyEmail').value || '';
+      document.getElementById('previewClientName').textContent = document.getElementById('clientName').value || 'Client';
+      document.getElementById('previewClientAddress').innerHTML = (document.getElementById('clientAddress').value || '').replace(/\n/g, '<br>');
+      document.getElementById('previewInvoiceNumber').textContent = document.getElementById('invoiceNumber').value || 'INV-001';
+      document.getElementById('previewInvoiceDate').textContent = document.getElementById('invoiceDate').value;
+      document.getElementById('previewDueDate').textContent = document.getElementById('dueDate').value;
+      document.getElementById('previewTerms').textContent = document.getElementById('paymentTerms').value || '';
+      document.getElementById('previewTaxRate').textContent = document.getElementById('taxRate').value || '0';
+      
+      // Update line items
+      const itemsContainer = document.getElementById('previewItems');
+      itemsContainer.innerHTML = '';
+      let subtotal = 0;
+      
+      document.querySelectorAll('.line-item').forEach(item => {
+        const desc = item.querySelector('.item-desc').value || '';
+        const qty = parseFloat(item.querySelector('.item-qty').value) || 0;
+        const rate = parseFloat(item.querySelector('.item-rate').value) || 0;
+        const amount = qty * rate;
+        subtotal += amount;
+        
+        const row = document.createElement('tr');
+        row.innerHTML = `
+          <td>${desc}</td>
+          <td class="text-right">${qty}</td>
+          <td class="text-right">$${rate.toFixed(2)}</td>
+          <td class="text-right">$${amount.toFixed(2)}</td>
+        `;
+        itemsContainer.appendChild(row);
+      });
+      
+      const taxRate = parseFloat(document.getElementById('taxRate').value) || 0;
+      const tax = subtotal * (taxRate / 100);
+      const total = subtotal + tax;
+      
+      document.getElementById('previewSubtotal').textContent = '$' + subtotal.toFixed(2);
+      document.getElementById('previewTax').textContent = '$' + tax.toFixed(2);
+      document.getElementById('previewTotal').textContent = '$' + total.toFixed(2);
+    }
+    
+    function removeItem(btn) {
+      btn.closest('.line-item').remove();
+      updatePreview();
+    }
+    
+    document.getElementById('addItemBtn').addEventListener('click', function() {
+      const container = document.getElementById('lineItems');
+      const newItem = document.createElement('div');
+      newItem.className = 'line-item';
+      newItem.innerHTML = `
+        <input type="text" placeholder="Description" class="item-desc">
+        <input type="number" placeholder="Qty" class="item-qty" value="1">
+        <input type="text" placeholder="Rate" class="item-rate" value="0">
+        <button class="remove-item" onclick="removeItem(this)">×</button>
+      `;
+      container.appendChild(newItem);
+    });
+    
+    document.getElementById('updatePreviewBtn').addEventListener('click', function() {
+      if (window.adSystem) {
+        window.adSystem.show(() => {
+          updatePreview();
+        });
+      } else {
+        updatePreview();
+      }
+    });
+    
+    // Auto-update on input change
+    document.querySelectorAll('.form-input').forEach(input => {
+      input.addEventListener('input', updatePreview);
+    });
+    
+    // Initial preview
+    updatePreview();
+  </script>
+</body>
+</html>

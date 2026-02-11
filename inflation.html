@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inflation Calculator 2026 | Savings & Investment Projection | FinanceHub</title>
+  <meta name="description" content="Free Inflation Calculator 2026. See how inflation erodes your purchasing power and how compound interest helps you beat it. Project your savings and investment growth over time.">
+  <meta name="keywords" content="inflation calculator, purchasing power calculator, savings projection, compound interest calculator, inflation rate 2026, real return calculator, future value calculator, inflation adjusted return, cost of living calculator, money value over time, inflation impact savings, retirement inflation calculator, CPI calculator, inflation forecast">
+  <meta name="author" content="FinanceHub 2026">
+  <meta name="robots" content="index, follow">
+  
+  <link rel="canonical" href="https://financehub2026.com/inflation.html">
+  
+  <meta property="og:title" content="Inflation Calculator 2026 | Savings Projection Tool">
+  <meta property="og:description" content="See how inflation affects your money and how compound interest helps you stay ahead.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://financehub2026.com/inflation.html">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Inflation Calculator 2026",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Calculate the impact of inflation on your savings and purchasing power. Project future values with compound interest and inflation adjustments."
+  }
+  </script>
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2310b981' rx='15' width='100' height='100'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='%23fff'>FH</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+    <p class="loading-text">Projecting your financial future...</p>
+    <div class="ad-container" id="adContainer">
+      <p class="ad-label">Sponsored</p>
+      <div class="ad-placeholder">
+        <i>📈</i>
+        <p>Advertisement Space</p>
+        <small>Contact us at sponsor.me.website@gmail.com</small>
+      </div>
+    </div>
+  </div>
+  
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo"><span class="logo-icon">FH</span>FinanceHub</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="tax-calc.html">Tax Calc</a>
+        <a href="mortgage.html">Mortgage</a>
+        <a href="crypto.html">Crypto</a>
+        <a href="inflation.html" class="text-accent">Inflation</a>
+        <a href="invoice.html">Invoice</a>
+        <a href="student-loans.html">Student Loans</a>
+        <a href="credit-cards.html">Credit Cards</a>
+        <a href="emergency-fund.html">Emergency Fund</a>
+        <a href="fire-timer.html">FIRE Timer</a>
+        <a href="startup-costs.html">Startup Costs</a>
+      </div>
+    </div>
+  </nav>
+  
+  <main class="main-content">
+    <div class="tool-container">
+      <header class="tool-header">
+        <h1>Inflation & Savings Projection Calculator</h1>
+        <p>See how inflation erodes your purchasing power and how compound interest helps you stay ahead. Project your real wealth growth over time.</p>
+      </header>
+      
+      <div class="tool-grid">
+        <div class="glass-card">
+          <h2 class="card-title"><i>💵</i> Savings Details</h2>
+          
+          <div class="form-group">
+            <label class="form-label">Current Savings ($)</label>
+            <input type="text" class="form-input" id="currentSavings" placeholder="50000" value="50000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Monthly Contribution ($)</label>
+            <input type="text" class="form-input" id="monthlyContrib" placeholder="1000" value="1000">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Annual Return Rate (%)</label>
+            <input type="text" class="form-input" id="returnRate" placeholder="7" value="7">
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Inflation Rate (%)</label>
+            <input type="text" class="form-input" id="inflationRate" placeholder="3" value="3">
+            <small class="text-muted mt-1" style="display: block; color: var(--text-muted); font-size: 0.8rem;">Historical average: ~3% annually</small>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Time Period (years)</label>
+            <input type="text" class="form-input" id="timePeriod" placeholder="20" value="20">
+          </div>
+          
+          <button class="btn btn-primary btn-full" id="calculateBtn">
+            <i>🧮</i> Project Future Value
+          </button>
+        </div>
+        
+        <div class="glass-card">
+          <h2 class="card-title"><i>📊</i> Projection Results</h2>
+          
+          <div class="result-grid">
+            <div class="result-item">
+              <div class="result-label">Nominal Future Value</div>
+              <div class="result-value" id="nominalValue">$1,047,651</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Inflation-Adjusted Value</div>
+              <div class="result-value" id="realValue">$580,270</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Total Contributions</div>
+              <div class="result-value" id="totalContrib">$290,000</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Investment Growth</div>
+              <div class="result-value positive" id="investmentGrowth">$757,651</div>
+            </div>
+          </div>
+          
+          <div class="result-item" style="background: rgba(239, 68, 68, 0.1); border-color: var(--danger);">
+            <div class="result-label">Purchasing Power Lost to Inflation</div>
+            <div class="result-value negative" id="inflationLoss" style="font-size: 1.75rem;">$467,381</div>
+          </div>
+          
+          <div class="result-grid mt-3">
+            <div class="result-item">
+              <div class="result-label">Real Annual Return</div>
+              <div class="result-value" id="realReturn">3.88%</div>
+            </div>
+            <div class="result-item">
+              <div class="result-label">Today's Equivalent</div>
+              <div class="result-value" id="todayEquivalent">$580,270</div>
+            </div>
+          </div>
+          
+          <div class="chart-container">
+            <canvas id="inflationChart"></canvas>
+          </div>
+        </div>
+      </div>
+      
+      <section class="educational-section">
+        <h2>Understanding Inflation and Your Money's Real Value</h2>
+        
+        <p>Inflation is often called the "silent thief" of wealth because it gradually erodes the purchasing power of your money. What $100 could buy ten years ago requires significantly more today. Understanding how inflation works and how to combat it is essential for long-term financial planning and wealth preservation.</p>
+        
+        <h3>What is Inflation and How is it Measured?</h3>
+        
+        <p>Inflation represents the rate at which the general level of prices for goods and services rises, causing purchasing power to fall. The most common measure is the Consumer Price Index (CPI), which tracks the cost of a basket of goods and services over time. The Federal Reserve targets a 2% annual inflation rate as optimal for economic growth.</p>
+        
+        <p>However, inflation can vary significantly across categories. Healthcare, education, and housing have historically risen faster than the overall inflation rate, while technology products often decrease in price. When planning for the future, consider your personal inflation rate based on your specific spending patterns.</p>
+        
+        <h3>The Power of Compound Interest vs Inflation</h3>
+        
+        <p>Compound interest is often called the eighth wonder of the world because it allows your money to grow exponentially over time. When you reinvest earnings, those earnings generate their own returns, creating a snowball effect. However, inflation works against this growth by reducing the real value of your returns.</p>
+        
+        <p>Your real return is your nominal return minus the inflation rate. If your investments earn 7% annually but inflation is 3%, your real return is approximately 4%. This is why simply keeping pace with inflation requires intentional investing rather than leaving money in savings accounts that typically offer interest rates below inflation.</p>
+        
+        <h3>Historical Inflation Rates and Trends</h3>
+        
+        <p>The United States has experienced varying inflation rates throughout history. The 1970s saw double-digit inflation, while the 2010s experienced unusually low inflation. The COVID-19 pandemic and subsequent economic policies led to inflation spikes in the early 2020s, reminding investors of inflation's potential impact.</p>
+        
+        <p>Over the long term, U.S. inflation has averaged approximately 3% annually. When projecting future values, using this historical average provides a reasonable baseline, though actual rates will fluctuate. Conservative planners may use higher inflation assumptions to ensure their projections are robust against unexpected inflation spikes.</p>
+        
+        <h3>Assets That Historically Beat Inflation</h3>
+        
+        <p>Not all investments respond equally to inflation. Stocks have historically provided the best long-term protection against inflation, as companies can raise prices to maintain profits. Real estate also tends to appreciate with inflation, and rental income can increase over time. Treasury Inflation-Protected Securities (TIPS) offer explicit inflation protection.</p>
+        
+        <p>Commodities like gold are often considered inflation hedges, though their performance is inconsistent. Cash and traditional bonds are most vulnerable to inflation, as fixed payments lose purchasing power. A diversified portfolio that includes inflation-resistant assets can help preserve your real wealth over time.</p>
+        
+        <h3>Calculating Real Returns and Purchasing Power</h3>
+        
+        <p>To understand your true investment performance, you must calculate real returns by adjusting for inflation. If your portfolio grew 10% in a year with 3% inflation, your real return is approximately 6.8% (using the formula: (1 + nominal) / (1 + inflation) - 1). This adjustment reveals whether you're actually building wealth or just keeping pace with rising prices.</p>
+        
+        <p>Our calculator shows both nominal and inflation-adjusted values, helping you understand what your future savings will actually be worth in today's dollars. This perspective is crucial for retirement planning, as you'll need to know whether your projected nest egg will support your desired lifestyle.</p>
+        
+        <h3>Strategies to Protect Against Inflation</h3>
+        
+        <p>Maximizing contributions to tax-advantaged accounts like 401(k)s and IRAs helps your money grow faster, partially offsetting inflation's impact. Investing in a diversified portfolio of stocks provides the best historical protection. Consider international investments for geographic diversification, as inflation rates vary globally.</p>
+        
+        <p>For fixed-income portions of your portfolio, consider TIPS and I-Bonds which adjust with inflation. Floating-rate bonds can also provide some protection as their yields adjust with interest rates. Avoid long-term fixed-rate investments when inflation is expected to rise, as locked-in rates will lose purchasing power.</p>
+        
+        <h3>Inflation's Impact on Retirement Planning</h3>
+        
+        <p>Retirement planning requires special attention to inflation because even modest annual increases compound dramatically over long retirement periods. A 3% inflation rate reduces purchasing power by approximately 50% over 23 years. Someone retiring at 65 needs to plan for 20-30 years of inflation impact.</p>
+        
+        <p>Many retirees underestimate inflation's effect because some expenses (like mortgages) may be fixed or decrease, while others (like healthcare) often increase faster than general inflation. Our calculator helps you project the real value of your retirement savings, ensuring you don't face an unexpected shortfall in your later years.</p>
+        
+        <h3>Using Our Inflation Calculator</h3>
+        
+        <p>Input your current savings, planned monthly contributions, expected investment return, estimated inflation rate, and time horizon. The calculator shows your nominal future value, inflation-adjusted value, and the purchasing power lost to inflation. Use this information to adjust your savings rate or investment strategy to meet your real financial goals.</p>
+        
+        <p>Experiment with different scenarios to understand how changes in return rates or inflation assumptions affect your outcomes. This sensitivity analysis helps you plan for various economic environments and ensures your financial plan remains robust regardless of future economic conditions.</p>
+      </section>
+      
+      <section class="keywords-section">
+        <h4>Related Inflation Topics</h4>
+        <div class="keywords-list">
+          <span class="keyword-tag">inflation calculator</span>
+          <span class="keyword-tag">purchasing power</span>
+          <span class="keyword-tag">compound interest</span>
+          <span class="keyword-tag">real return</span>
+          <span class="keyword-tag">CPI index</span>
+          <span class="keyword-tag">inflation hedge</span>
+          <span class="keyword-tag">future value</span>
+          <span class="keyword-tag">retirement inflation</span>
+          <span class="keyword-tag">TIPS bonds</span>
+          <span class="keyword-tag">I bonds</span>
+          <span class="keyword-tag">cost of living</span>
+          <span class="keyword-tag">money value</span>
+          <span class="keyword-tag">inflation rate 2026</span>
+          <span class="keyword-tag">real vs nominal</span>
+          <span class="keyword-tag">wealth preservation</span>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <section class="sponsorship-section">
+    <h3>🤝 Become a Sponsor</h3>
+    <p>Reach millions of financially-savvy users. Partner with FinanceHub 2026.</p>
+    <a href="mailto:sponsor.me.website@gmail.com" class="sponsorship-email">
+      <i>📧</i> sponsor.me.website@gmail.com
+    </a>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>FinanceHub 2026</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tax-calc.html">Tax Calculator</a></li>
+          <li><a href="mortgage.html">Mortgage Calculator</a></li>
+          <li><a href="crypto.html">Crypto Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>All Tools</h4>
+        <ul>
+          <li><a href="inflation.html">Inflation Calculator</a></li>
+          <li><a href="invoice.html">Invoice Generator</a></li>
+          <li><a href="student-loans.html">Student Loan Calculator</a></li>
+          <li><a href="credit-cards.html">Credit Card Rewards</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>More Tools</h4>
+        <ul>
+          <li><a href="emergency-fund.html">Emergency Fund</a></li>
+          <li><a href="fire-timer.html">FIRE Calculator</a></li>
+          <li><a href="startup-costs.html">Startup Costs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="mailto:sponsor.me.website@gmail.com">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FinanceHub. All rights reserved. 100% Privacy-First. No data stored.</p>
+    </div>
+  </footer>
+  
+  <script src="js/main.js"></script>
+  <script>
+    (function() {
+      let inflationChart = null;
+      
+      function calculateInflation() {
+        const currentSavings = parseInput(document.getElementById('currentSavings').value) || 0;
+        const monthlyContrib = parseInput(document.getElementById('monthlyContrib').value) || 0;
+        const returnRate = parseFloat(document.getElementById('returnRate').value) || 0;
+        const inflationRate = parseFloat(document.getElementById('inflationRate').value) || 0;
+        const timePeriod = parseInt(document.getElementById('timePeriod').value) || 20;
+        
+        const monthlyRate = returnRate / 100 / 12;
+        const numMonths = timePeriod * 12;
+        
+        // Calculate future value with compound interest
+        let nominalValue = currentSavings * Math.pow(1 + monthlyRate, numMonths);
+        for (let i = 0; i < numMonths; i++) {
+          nominalValue += monthlyContrib * Math.pow(1 + monthlyRate, numMonths - i - 1);
+        }
+        
+        const totalContrib = currentSavings + (monthlyContrib * numMonths);
+        const investmentGrowth = nominalValue - totalContrib;
+        
+        // Calculate inflation-adjusted value
+        const realValue = nominalValue / Math.pow(1 + inflationRate / 100, timePeriod);
+        const inflationLoss = nominalValue - realValue;
+        
+        // Real return calculation
+        const realReturn = ((1 + returnRate / 100) / (1 + inflationRate / 100) - 1) * 100;
+        
+        // Update display
+        document.getElementById('nominalValue').textContent = formatCurrency(nominalValue);
+        document.getElementById('realValue').textContent = formatCurrency(realValue);
+        document.getElementById('totalContrib').textContent = formatCurrency(totalContrib);
+        document.getElementById('investmentGrowth').textContent = formatCurrency(investmentGrowth);
+        document.getElementById('inflationLoss').textContent = formatCurrency(inflationLoss);
+        document.getElementById('realReturn').textContent = realReturn.toFixed(2) + '%';
+        document.getElementById('todayEquivalent').textContent = formatCurrency(realValue);
+        
+        updateChart(currentSavings, monthlyContrib, returnRate, inflationRate, timePeriod);
+      }
+      
+      function updateChart(currentSavings, monthlyContrib, returnRate, inflationRate, years) {
+        const ctx = document.getElementById('inflationChart').getContext('2d');
+        
+        if (inflationChart) {
+          inflationChart.destroy();
+        }
+        
+        const labels = [];
+        const nominalData = [];
+        const realData = [];
+        
+        const monthlyRate = returnRate / 100 / 12;
+        
+        for (let year = 0; year <= years; year++) {
+          labels.push('Year ' + year);
+          
+          const numMonths = year * 12;
+          let nominal = currentSavings * Math.pow(1 + monthlyRate, numMonths);
+          for (let i = 0; i < numMonths; i++) {
+            nominal += monthlyContrib * Math.pow(1 + monthlyRate, numMonths - i - 1);
+          }
+          
+          const real = nominal / Math.pow(1 + inflationRate / 100, year);
+          
+          nominalData.push(nominal);
+          realData.push(real);
+        }
+        
+        inflationChart = new Chart(ctx, {
+          type: 'line',
+          data: {
+            labels: labels,
+            datasets: [{
+              label: 'Nominal Value',
+              data: nominalData,
+              borderColor: '#10b981',
+              backgroundColor: 'rgba(16, 185, 129, 0.1)',
+              fill: true,
+              tension: 0.4
+            }, {
+              label: 'Inflation-Adjusted Value',
+              data: realData,
+              borderColor: '#3b82f6',
+              backgroundColor: 'rgba(59, 130, 246, 0.1)',
+              fill: true,
+              tension: 0.4
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: {
+              intersect: false,
+              mode: 'index'
+            },
+            plugins: {
+              legend: {
+                position: 'bottom'
+              }
+            },
+            scales: {
+              y: {
+                ticks: {
+                  callback: function(value) {
+                    return '$' + (value / 1000) + 'k';
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      document.getElementById('calculateBtn').addEventListener('click', function() {
+        if (window.adSystem) {
+          window.adSystem.show(() => {
+            calculateInflation();
+          });
+        } else {
+          calculateInflation();
+        }
+      });
+      
+      const inputs = document.querySelectorAll('.form-input');
+      inputs.forEach(input => {
+        input.addEventListener('change', calculateInflation);
+      });
+      
+      calculateInflation();
+    })();
+  </script>
+</body>
+</html>
